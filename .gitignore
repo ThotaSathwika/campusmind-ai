@@ -20,3 +20,7 @@ evaluation/m1_runs/
 reports/M1_Evaluation.xlsx
 .pytest_cache/
 .coverage
+
+!demo/CampusMind-AI-Thota-Sathwika.mp4
+!reports/AI_Evaluation.xlsx
+reports/rerun/

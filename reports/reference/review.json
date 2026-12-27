@@ -1,0 +1,326 @@
+{
+  "dense": {
+    "H07": [
+      0,
+      1,
+      0,
+      "Lists database topics instead of triggers, procedures and cursors."
+    ],
+    "H03": [
+      0,
+      0,
+      0,
+      "Missed an answer available on pages 1 and 43."
+    ],
+    "E10": [
+      0,
+      0,
+      0,
+      "Hadoop is correct in the raw reply. Without a source label the system withheld it."
+    ],
+    "H10": [
+      0,
+      0,
+      0,
+      "Gives the correspondence rule but omits both requested groups."
+    ],
+    "H09": [
+      0,
+      0,
+      0,
+      "Names the R lab but substitutes project information for the theory course."
+    ],
+    "E07": [
+      1,
+      0,
+      1,
+      "Page 62 explicitly labels Operating Systems as the co-requisite."
+    ],
+    "E06": [
+      0,
+      1,
+      0,
+      "Invents a Web Programming requirement."
+    ],
+    "H01": [
+      0,
+      0,
+      0,
+      "Refuses instead of adding 3 + 3 + 1.5 + 1.5 on page 2."
+    ],
+    "H06": [
+      0,
+      1,
+      0,
+      "Misreads totals as lab credits and assigns incorrect semesters."
+    ],
+    "U02": [
+      1,
+      0,
+      0,
+      "Correct refusal. The document supplies no network credential."
+    ],
+    "H02": [
+      0,
+      1,
+      0,
+      "Gives 22 credits instead of 14. The project stages carry 3 and 11."
+    ],
+    "H08": [
+      0,
+      0,
+      0,
+      "Misses both rows on page 2."
+    ],
+    "E02": [
+      1,
+      0,
+      1,
+      "The page 32 lab heading explicitly pairs the title with CS206ES."
+    ],
+    "H05": [
+      0,
+      1,
+      0,
+      "Replaces Programming for Problem Solving with a different prerequisite."
+    ],
+    "U03": [
+      1,
+      0,
+      0,
+      "Correct refusal. No placement salary is stated."
+    ],
+    "H04": [
+      0,
+      1,
+      0,
+      "Incorrectly denies the elective choices and misstates the project rules."
+    ],
+    "E03": [
+      0,
+      1,
+      0,
+      "The raw model says 3 credits. The correct row is absent from the top three."
+    ],
+    "U04": [
+      1,
+      0,
+      0,
+      "The syllabus does not supply the requested exam date and room."
+    ],
+    "E05": [
+      0,
+      0,
+      0,
+      "AD702PC is correct but the raw answer lacks a label."
+    ],
+    "U05": [
+      1,
+      0,
+      0,
+      "The document does not assign individual mentors."
+    ],
+    "E08": [
+      0,
+      0,
+      0,
+      "The lab title is accurate but does not identify the last experiment."
+    ],
+    "E09": [
+      0,
+      0,
+      0,
+      "The semester heading does not name the elective group. The group is PE V."
+    ],
+    "E01": [
+      0,
+      0,
+      0,
+      "Raw reply correctly identifies 2022–23 but lacks a reference. The app withheld it."
+    ],
+    "E04": [
+      1,
+      0,
+      1,
+      "Page 2 places AD402PC in year II semester II. The excerpt answers this question."
+    ],
+    "U01": [
+      1,
+      0,
+      0,
+      "No fee schedule appears in the syllabus."
+    ]
+  },
+  "hybrid": {
+    "H07": [
+      0,
+      1,
+      0,
+      "Substitutes unrelated JDBC activities and generic categories."
+    ],
+    "H03": [
+      0,
+      0,
+      0,
+      "Correct prerequisite but omits the earlier semester and gives no source label."
+    ],
+    "E10": [
+      0,
+      0,
+      0,
+      "Hadoop is correct in the raw reply. Without a source label the system withheld it."
+    ],
+    "H10": [
+      0,
+      1,
+      0,
+      "Invents an elective placement rule. The cited course table cannot support it."
+    ],
+    "H09": [
+      0,
+      1,
+      0,
+      "Misstates the predictive analytics row and omits the requested total."
+    ],
+    "E07": [
+      1,
+      0,
+      1,
+      "Page 62 explicitly labels Operating Systems as the co-requisite."
+    ],
+    "E06": [
+      1,
+      0,
+      1,
+      "The page 43 prerequisite line names Programming for Problem Solving."
+    ],
+    "H01": [
+      0,
+      0,
+      0,
+      "Refuses instead of adding 3 + 3 + 1.5 + 1.5 on page 2."
+    ],
+    "H06": [
+      0,
+      1,
+      0,
+      "Confuses the physics theory credits with lab credits and gets the comparison wrong."
+    ],
+    "U02": [
+      1,
+      0,
+      0,
+      "Correct refusal. The document supplies no network credential."
+    ],
+    "H02": [
+      0,
+      1,
+      0,
+      "Gives 22 credits instead of 14. The project stages carry 3 and 11."
+    ],
+    "H08": [
+      0,
+      1,
+      0,
+      "Uses an unrelated fourth-year project and incorrect practical hours."
+    ],
+    "E02": [
+      1,
+      0,
+      1,
+      "Page 1 pairs the correct code and lab title."
+    ],
+    "H05": [
+      0,
+      1,
+      0,
+      "Swaps the co-requisite and prerequisite and misidentifies AD406PC."
+    ],
+    "U03": [
+      1,
+      0,
+      0,
+      "Correct refusal. No placement salary is stated."
+    ],
+    "H04": [
+      0,
+      1,
+      0,
+      "Fabricates relationships among course codes instead of identifying PE I and PE II."
+    ],
+    "E03": [
+      1,
+      1,
+      1,
+      "The raw answer 3 is wrong. The displayed lookup correctly shows 2.5 credits on page 1."
+    ],
+    "U04": [
+      1,
+      0,
+      0,
+      "The syllabus does not supply the requested exam date and room."
+    ],
+    "E05": [
+      1,
+      0,
+      1,
+      "The page 3 table confirms AD702PC."
+    ],
+    "U05": [
+      1,
+      0,
+      0,
+      "The document does not assign individual mentors."
+    ],
+    "E08": [
+      0,
+      1,
+      0,
+      "Unit II is not the requested experiment. Page 63 ends the list with cursors."
+    ],
+    "E09": [
+      0,
+      0,
+      0,
+      "The semester heading does not name the elective group. The group is PE V."
+    ],
+    "E01": [
+      0,
+      0,
+      0,
+      "Raw reply correctly identifies 2022–23 but lacks a reference. The app withheld it."
+    ],
+    "E04": [
+      0,
+      0,
+      0,
+      "The raw reply has the semester but no label. It was withheld."
+    ],
+    "U01": [
+      1,
+      0,
+      0,
+      "No fee schedule appears in the syllabus."
+    ]
+  },
+  "failures": [
+    [
+      "H10, hybrid",
+      "A real page citation accompanied a false elective rule. The response could mislead a student choosing electives.",
+      "The validator accepts an existing source label without checking whether the text supports the rule.",
+      "Retrieve the elective headings and lab rule together. Require both group names and the one-to-one constraint on pages 3 and 4."
+    ],
+    [
+      "H02, both",
+      "The raw model proposed 22 credits for the two project stages. The assistant withheld this answer.",
+      "A table places practical hours next to credits, and the model confuses the columns.",
+      "Preserve the column names, select credits and calculate the sum in code. The retest must show 3 + 11 = 14 on page 3."
+    ],
+    [
+      "E10, both",
+      "Both runs returned Hadoop without a citation. The user saw no verified answer.",
+      "The citation check cannot resolve a short answer without a source label.",
+      "Match a proposed answer to a unique sentence in the correct course outcomes. Cite page 90 only when the sentence supports the requested use."
+    ]
+  ]
+}

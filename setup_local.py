@@ -31,7 +31,10 @@ def main():
         sum(SIZES_MB[n] for n in missing),
         "MB",
     )
-    check_space(free, missing)
+    if missing or not PDF.is_file() or digest(PDF) != SHA:
+        check_space(free, missing)
+    elif free < 2 * 1024**3:
+        print("Low free space. Free up disk space for macOS swap before heavy use.")
     if args.check:
         return
     old = PDF.parents[2] / "CampusMind-AI" / "data" / "curriculum.pdf"

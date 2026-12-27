@@ -9,7 +9,7 @@ from evaluation.workbook import export
 from src.profile import CTX, OUTPUT
 
 
-def main():
+def main(reference=False):
     p = argparse.ArgumentParser()
     p.add_argument("--out", default="evaluation/m1_runs")
     a = p.parse_args()
@@ -37,8 +37,9 @@ def main():
         "seed": 42,
         "num_ctx": CTX,
         "num_predict": OUTPUT,
-        "num_batch": 64,
-        "keep_alive": 0,
+        "num_batch": 512 if reference else 64,
+        "num_thread": 2 if reference else "auto",
+        "keep_alive": "15m" if reference else 0,
         "order": "fixed seeded shuffled questions; alternate mode order by question; warmup excluded",
     }
     (out / "metadata.json").write_text(json.dumps(meta, indent=2))
@@ -60,6 +61,8 @@ def main():
             print(
                 row["id"], mode, result["status"], result.get("seconds", ""), flush=True
             )
+    if reference:
+        return
     export(out, Path("reports/M1_Evaluation.xlsx"))
     print(
         "Fill the manual scores, hallucination flags and citation correctness in reports/M1_Evaluation.xlsx."

@@ -1,0 +1,781 @@
+{
+  "H07": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "Relational Model, Normalization, DDL (Data Definition Language)",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P63C1",
+        "page": 63,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                AD407PC: DATABASE MANAGEMENT SYSTEMS LAB\n\nB.Tech. II Year II Sem.                                                L T  P C\n                                                                        0  0  2  1\nCo-requisites: “Database Management Systems”.\n\nCourse Objectives:\n       Introduce ER data model, database design and normalization\n       Learn SQL basics for data definition and data manipulation\n\nCourse Outcomes:\n   ●  Design database schema for a given application and apply normalization\n   ●   Acquire skills in using SQL commands for data definition and data manipulation.\n   ●  Develop solutions for database applications using procedures, cursors and triggers\n\nList of Experiments:\n1. Concept design with E-R Model\n2. Relational Model\n3. Normalization\n4. Practicing DDL commands\n5. Practicing DML commands",
+        "similarity": 0.5612
+      },
+      {
+        "id": "P50C4",
+        "page": 50,
+        "text": "like railway, bus, movie ticket booking, etc.]\n\n    7.  Write a program to perform CRUD operations on the student table in a database using JDBC.\n\n    8.  Write a Java program that works as a simple calculator. Use a grid layout to arrange buttons\n         for the digits and for the +, -,*, % operations. Add a text field to display the result. Handle any\n        possible exceptions like divided by zero.\n\n    9.  Write a Java program that handles all mouse events and shows the event name at the center\n        of the window when a mouse event is fired. [Use Adapter classes]\n\nREFERENCE BOOKS:\n    1.  Java for Programmers, P. J. Deitel and H. M.",
+        "similarity": 0.51
+      },
+      {
+        "id": "P50C3",
+        "page": 50,
+        "text": "program to demonstrate the OOP principles.   [i.e., Encapsulation, Inheritance,\n       Polymorphism and Abstraction]\n\n    3.  Write a Java program to handle checked and unchecked exceptions. Also, demonstrate the\n       usage of custom exceptions in real time scenario.\n\n    4.  Write a Java program on Random Access File class to perform different read and write\n        operations.\n\n    5.  Write a Java program to demonstrate the working of different collection classes. [Use package\n        structure to store multiple classes].\n\n    6.  Write a program to synchronize the threads acting on the same object. [Consider the example\n        of any reservations like railway, bus, movie ticket booking, etc.]\n\n    7.  Write a program to perform CRUD operations on the student table in",
+        "similarity": 0.5034
+      }
+    ],
+    "status": "unverified",
+    "seconds": 5.595,
+    "host_peak_mib": 1996.29,
+    "host_delta_mib": 1.66
+  },
+  "H03": {
+    "answer": "Not found in the document.",
+    "raw_answer": "Not found in the document.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P49C1",
+        "page": 49,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n               AD307PC: INTRODUCTION TO DATA STRUCTURES LAB\nB.Tech. II Year I Sem.                                                 L T  P C\n                                                                        0  0  2  1\nPrerequisites: A Course on “Programming for problem solving”.\n\nCourse Objectives:\n   ●    It covers various concepts of C programming language\n   ●    It introduces searching and sorting algorithms\n   ●    It provides an understanding of data structures such as stacks and queues.\n\nCourse Outcomes:\n   ●   Ability to develop C programs for computing and real-life applications using basic elements like\n        control statements, arrays, functions, pointers and strings, and data structures like stacks,\n       queues and linked lists.\n   ●   Ability to Implement searching and sorting algorithms\n\nList of Experiments:",
+        "similarity": 0.6969
+      },
+      {
+        "id": "P9C1",
+        "page": 9,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                 CS103ES: PROGRAMMING FOR PROBLEM SOLVING\n B.Tech. I Year I Sem.                                                 L T  P C\n                                                                        3  0  0  3\nCourse Objectives:\n   ●  To learn the fundamentals of computers.\n   ●  To understand the various steps in program development.\n   ●  To learn the syntax and semantics of the C programming language.\n   ●  To learn the usage of structured programming approaches in solving problems.\n\nCourse Outcomes: The student will learn\n   ●  To write algorithms and to draw flowcharts for solving problems.\n   ●  To convert the algorithms/flowcharts to C programs.\n   ●  To code and test a given logic in the C programming language.\n   ●  To decompose a",
+        "similarity": 0.6887
+      },
+      {
+        "id": "P71C1",
+        "page": 71,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                       AD503PC: COMPUTER NETWORKS\n B.Tech. III Year I Sem.                                                L T P C\n                                                                        3  0 0  3\nPrerequisites\n      A course on “Programming for problem solving”\n      A course on “Data Structures”\nCourse Objectives\n      The objective of the course is to equip the students with a general overview of the concepts\n      and fundamentals of computer networks.\n       Familiarize the students with the standard models for the layered approach to communication\n       between machines in a network and the protocols of the various layers.\nCourse Outcomes\n       Gain the knowledge of the basic computer network technology.\n       Gain the knowledge of the functions of",
+        "similarity": 0.6321
+      }
+    ],
+    "status": "refusal",
+    "seconds": 3.623,
+    "host_peak_mib": 1985.89,
+    "host_delta_mib": 0.0
+  },
+  "E10": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "Hadoop",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P90C1",
+        "page": 90,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                        AD603PC: BIG DATA ANALYTICS\nB.Tech. III Year II Sem.                                                L T P C\n                                                                        3 0  0 3\nCourse Objectives\n       Provide the knowledge of principles and techniques for Big data Analytics and give an\n       exposure of the frontiers of Big data Analytics\n\nCourses Outcomes\n       Understand the importance of big data analytics and its types\n       Perform analytics on big data\n       Proficiency in big data storage and processing in Hadoop\n       Data analytics through MongoDB\n       Data analytics through R\n\nUNIT - I\nTypes of Digital data: Classification of Digital Data,\nIntroduction to Big Data: Evolution of Big Data, definition of",
+        "similarity": 0.7279
+      },
+      {
+        "id": "P102C1",
+        "page": 102,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                      AD605PC: BIG DATA ANALYTICS LAB\n\nB.Tech. III Year II Sem.                                                L T P C\n                                                                        0 0  3 1.5\nCourse Objectives\n       Provide knowledge of Big data Analytics principles and techniques.\n       Designed to give an exposure of the frontiers of Big data Analytics\n\nCourse Outcomes\n      Use Excel as an Analytical tool and visualization tool.\n        Ability to program using HADOOP and Map reduce\n        Ability to perform data analytics using ML in R.\n      Use MongoDB to perform data analytics\n\nList of Experiments\n       1.  Create a Hadoop cluster\n       2.  Implement a simple map-reduce job that builds an inverted index on the",
+        "similarity": 0.6341
+      },
+      {
+        "id": "P90C2",
+        "page": 90,
+        "text": "- I\nTypes of Digital data: Classification of Digital Data,\nIntroduction to Big Data: Evolution of Big Data, definition of big data, Traditional Business Intelligence\nvs BigData, Coexistence of Big Data and Data Warehouse.\nBig Data Analytics: introduction to Big Data Analytics, What Big Data Analytics Isn’t, Sudden Hype\nAround Big Data Analytics, Classification of Analytics, Greatest Challenges that Prevent Business from\nCapitalizing Big Data, Top Challenges Facing Big Data, Big Data Analytics Importance, Data Science,\nTerminologies used in Big Data Environments.\n\nUNIT - II\nHadoop: Features of Hadoop, Key advantages of hadoop, versions of hadoop, overview of hadoop\necosystem, Hadoop  distributions. Need of hadoop, RDBMS vs Hadoop, Distribution computing",
+        "similarity": 0.621
+      }
+    ],
+    "status": "unverified",
+    "seconds": 4.744,
+    "host_peak_mib": 1986.57,
+    "host_delta_mib": 3.52
+  },
+  "H10": {
+    "answer": "[P3C1] PDF page 3\nR22 B.Tech. AI & DS Syllabus JNTU Hyderabad\n\nAD701PC Introduction to Predictive Analytics (L T P Credits: 2)\nAD702PC Web and Social Media Analytics (L T P Credits: 3)\n\nThe curriculum rule for the PE III lab is that it must be in 1-1 correspondence between courses.",
+    "raw_answer": "[S3] PDF page 3\nR22 B.Tech. AI & DS Syllabus JNTU Hyderabad\n\nAD701PC Introduction to Predictive Analytics (L T P Credits: 2)\nAD702PC Web and Social Media Analytics (L T P Credits: 3)\n\nThe curriculum rule for the PE III lab is that it must be in 1-1 correspondence between courses.",
+    "cited": [
+      {
+        "id": "P3C1",
+        "page": 3,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nIV YEAR I SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P    Credits\n           Code\n   1     AD701PC    Introduction to Predictive Analytics                 2    0   0      2\n   2     AD702PC   Web and Social Media Analytics                   3   0   0      3\n   3                     Professional Elective -III                         3   0   0      3\n   4                     Professional Elective -IV                         3   0    0      3\n   5                Open Elective - II                               3   0   0      3\n   6     AD703PC    Professional Practice, Law & Ethics                2   0   0      2\n   7                     Professional Elective -III Lab                      0   0   2      1\n   8     AD704PC    Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.",
+        "similarity": 0.5347
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "P2C4",
+        "page": 2,
+        "text": "AD603PC    Big Data Analytics                              3   0   0      3\n   4                     Professional Elective – II                         3   0   0      3\n   5                Open Elective-I                                3   0   0      3\n   6     AD604PC   Machine Learning Lab                           0   0   3      1.5\n   7     AD605PC    Big Data Analytics Lab                           0   0   3      1.5\n   8     AD606PC     Industrial Oriented Mini Project/ Internship/Skill\n                                                                  0   0   4      2\n                      Development Course (UI design-Flutter)\n   9      *MC609     Environmental Science                          3   0   0      0\n                                                                    Total  18   0   10     20\n\nEnvironmental Science in III Yr II Sem Should be Registered by Lateral Entry Students Only.\n\n\n\n\n                                                            Page 2 of 145",
+        "similarity": 0.61
+      },
+      {
+        "id": "P3C3",
+        "page": 3,
+        "text": "Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information Retrieval Systems\n AD623PE       Pattern Recognition\n AD624PE      Computer Vision and Robotics\n AD625PE      Data Warehousing and Business Intelligence\n\nProfessional Elective - III\n AD731PE        Internet of Things\n AD732PE      Data Mining\n AD733PE        Scripting Languages\n AD734PE       Mobile Application Development\n AD735PE       Cryptography and Network Security\n\n# Courses in PE - III and PE - III Lab must be in 1-1 correspondence.\n\n\n\n                                                            Page 3 of 145",
+        "similarity": 0.5942
+      },
+      {
+        "id": "P3C1",
+        "page": 3,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nIV YEAR I SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P    Credits\n           Code\n   1     AD701PC    Introduction to Predictive Analytics                 2    0   0      2\n   2     AD702PC   Web and Social Media Analytics                   3   0   0      3\n   3                     Professional Elective -III                         3   0   0      3\n   4                     Professional Elective -IV                         3   0    0      3\n   5                Open Elective - II                               3   0   0      3\n   6     AD703PC    Professional Practice, Law & Ethics                2   0   0      2\n   7                     Professional Elective -III Lab                      0   0   2      1\n   8     AD704PC    Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.",
+        "similarity": 0.5347
+      }
+    ],
+    "status": "answered",
+    "seconds": 13.206,
+    "host_peak_mib": 1995.03,
+    "host_delta_mib": 12.06
+  },
+  "H09": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "AD505PC: INTRODUCTION TO DATA SCIENCE USING R LAB  \nAD704PC Project Stage - I 0 0 6 3",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P81C1",
+        "page": 81,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n             AD505PC: INTRODUCTION TO DATA SCIENCE USING R LAB\n\nB.Tech. III Year I Sem.                                                L T P C\n                                                                        0 0 2  1\nPre-requisites: Any programming language.\n\nCourse Objectives:\n       Familiarize with R basic programming concepts, various data structures for handling datasets,\n        various graph representations and Exploratory Data Analysis concepts\n\nCourse Outcomes:\n       Setup R programming environment.\n       Understand and use R – Data types and R – Data Structures.\n       Develop programming logic using R – Packages.\n       Analyze data sets using R – programming capabilities\n\nLIST OF EXPERIMENTS:\n1. Download and install R-Programming environment and install basic packages using\ninstall.packages() command in",
+        "similarity": 0.5525
+      },
+      {
+        "id": "P69C1",
+        "page": 69,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                   AD502PC: INTRODUCTION TO DATA SCIENCE\n\nB.Tech. III Year I Sem.                                                L T  P C\n                                                                        3  0  0  3\nCourse Objectives:\n       Learn concepts, techniques and tools they need to deal with various facets of data science\n         practice, including data collection and integration\n       Understand the basic types of data and basic statistics\n       Identify the importance of data reduction and data visualization techniques\n\nCourse Outcomes:\n       Understand basic terms of statistical modeling and data science\n       Implementation of R programming concepts\n        utilize R elements for data visualization and prediction\n\nUNIT - I\nIntroduction\nDefinition of Data Science- Big Data and Data",
+        "similarity": 0.5121
+      },
+      {
+        "id": "P3C1",
+        "page": 3,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nIV YEAR I SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P    Credits\n           Code\n   1     AD701PC    Introduction to Predictive Analytics                 2    0   0      2\n   2     AD702PC   Web and Social Media Analytics                   3   0   0      3\n   3                     Professional Elective -III                         3   0   0      3\n   4                     Professional Elective -IV                         3   0    0      3\n   5                Open Elective - II                               3   0   0      3\n   6     AD703PC    Professional Practice, Law & Ethics                2   0   0      2\n   7                     Professional Elective -III Lab                      0   0   2      1\n   8     AD704PC    Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.",
+        "similarity": 0.5047
+      }
+    ],
+    "status": "unverified",
+    "seconds": 7.641,
+    "host_peak_mib": 1985.82,
+    "host_delta_mib": 6.74
+  },
+  "E07": {
+    "answer": "Co-requisite: A course on “Operating Systems”. [P62C1]",
+    "raw_answer": "Operating Systems",
+    "cited": [
+      {
+        "id": "P62C1",
+        "page": 62,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                      AD406PC: OPERATING SYSTEMS LAB\n\nB.Tech. II Year II Sem.                                                L T  P C\n                                                                        0  0  2  1\nPrerequisites: A course on “Programming for Problem Solving”, A course on “Computer Organization\nand Architecture”.\n\nCo-requisite: A course on “Operating Systems”.\n\nCourse Objectives:\n      To provide an understanding of the design aspects of operating system concepts through\n        simulation\n       Introduce basic Unix commands, system call interface for process management, interprocess\n       communication and I/O in Unix\n\nCourse Outcomes:\n   ●  Simulate  and  implement  operating  system  concepts  such  as  scheduling,  deadlock\n      management, file management and memory management.\n   ●  Able to implement C programs using Unix system calls\n\nList",
+        "similarity": 0.5289
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "P58C2",
+        "page": 58,
+        "text": "communication and I/O in Unix\n\nCourse Outcomes:\n   ●    Will be able to control access to a computer and the files that may be shared\n   ●   Demonstrate the knowledge of the components of computers and their respective roles in\n       computing.\n   ●    Ability to recognize and resolve user problems with standard operating environments.\n   ●   Gain  practical  knowledge  of how  programming  languages,  operating  systems, and\n        architectures interact and how to use each effectively.\n\nUNIT - I\nOperating System  - Introduction, Structures  - Simple Batch, Multiprogrammed, Time-shared,\nPersonal Computer,  Parallel,  Distributed  Systems,  Real-Time  Systems, System components,\nOperating System services, System Calls\nProcess  - Process concepts and scheduling, Operations on processes, Cooperating Processes,\nThreads\n\nUNIT",
+        "similarity": 0.5572
+      },
+      {
+        "id": "P62C1",
+        "page": 62,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                      AD406PC: OPERATING SYSTEMS LAB\n\nB.Tech. II Year II Sem.                                                L T  P C\n                                                                        0  0  2  1\nPrerequisites: A course on “Programming for Problem Solving”, A course on “Computer Organization\nand Architecture”.\n\nCo-requisite: A course on “Operating Systems”.\n\nCourse Objectives:\n      To provide an understanding of the design aspects of operating system concepts through\n        simulation\n       Introduce basic Unix commands, system call interface for process management, interprocess\n       communication and I/O in Unix\n\nCourse Outcomes:\n   ●  Simulate  and  implement  operating  system  concepts  such  as  scheduling,  deadlock\n      management, file management and memory management.\n   ●  Able to implement C programs using Unix system calls\n\nList",
+        "similarity": 0.5289
+      },
+      {
+        "id": "P58C1",
+        "page": 58,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                        AD404PC: OPERATING SYSTEMS\nB.Tech. II Year II Sem.                                                L T  P C\n                                                                        3  0  0  3\nPrerequisites:\n    1.  A course on “Computer Programming and Data Structures”.\n    2.  A course on “Computer Organization and Architecture”.\n\nCourse Objectives:\n   ●   Introduce operating system concepts (i.e., processes, threads, scheduling, synchronization,\n        deadlocks, memory management, file and I/O subsystems and protection)\n   ●   Introduce the issues to be considered in the design and development of operating system\n   ●   Introduce basic Unix commands, system call interface for process management, interprocess\n       communication and I/O in Unix\n\nCourse Outcomes:\n   ●    Will be able to control access to a computer and the files",
+        "similarity": 0.5129
+      }
+    ],
+    "status": "lookup",
+    "seconds": 4.879,
+    "host_peak_mib": 1996.57,
+    "host_delta_mib": 24.96
+  },
+  "E06": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "AD303PC Data Structures requires a course in AD513PE Web Programming.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P1C4",
+        "page": 1,
+        "text": "Foundations            3    1   0     4\n   2    AD302PC    Digital Electronics                              3    0   0     3\n   3    AD303PC   Data Structures                                3    0   0     3\n   4    AD304PC   Object Oriented Programming through Java          3    0   0     3\n   5    AD305PC   Computer Organization and Architecture            3    0   0     3\n   6    AD306PC    Digital Electronics Lab                           0    0   2     1\n   7    AD307PC   Introduction to Data Structures Lab                 0    0   2     1\n   8    AD308PC   Java Programming Lab                          0    0   2     1\n   9    AD309PC   Data visualization- R Programming/ Power BI        0    0   2     1\n   10     *MC310    Constitution of India                             3    0   0     0\n                                                                   Total   18   0  10    20\n\n\n\n                                                            Page 1 of 145",
+        "similarity": 0.5595
+      },
+      {
+        "id": "P3C3",
+        "page": 3,
+        "text": "Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information Retrieval Systems\n AD623PE       Pattern Recognition\n AD624PE      Computer Vision and Robotics\n AD625PE      Data Warehousing and Business Intelligence\n\nProfessional Elective - III\n AD731PE        Internet of Things\n AD732PE      Data Mining\n AD733PE        Scripting Languages\n AD734PE       Mobile Application Development\n AD735PE       Cryptography and Network Security\n\n# Courses in PE - III and PE - III Lab must be in 1-1 correspondence.\n\n\n\n                                                            Page 3 of 145",
+        "similarity": 0.4674
+      },
+      {
+        "id": "P2C3",
+        "page": 2,
+        "text": "0      3\n   6     AD505PC    Introduction to Data Science using R Lab            0    0   2      1\n   7     AD506PC   Computer Networks Lab                         0   0   2      1\n   8     EN508HS   Advanced English Communication Skills Lab         0   0   2      1\n   9     AD507PC    ETL-Kafka/Talend                              0   0   2      1\n   10      *MC510      Intellectual Property Rights                       3   0   0      0\n                                                                    Total  18   1   08     20\n\nIII YEAR II SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P   Credits\n           Code\n   1     AD601PC    Automata theory and Compiler Design              3   0   0      3\n   2     AD602PC    Machine Learning                              3   0   0      3\n   3     AD603PC    Big Data Analytics                              3   0   0      3\n   4                     Professional Elective – II                         3   0   0      3\n   5                Open Elective-I",
+        "similarity": 0.443
+      }
+    ],
+    "status": "unverified",
+    "seconds": 7.373,
+    "host_peak_mib": 1990.32,
+    "host_delta_mib": 6.63
+  },
+  "H01": {
+    "answer": "Not found in the document.",
+    "raw_answer": "Not found in the document.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P90C1",
+        "page": 90,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                        AD603PC: BIG DATA ANALYTICS\nB.Tech. III Year II Sem.                                                L T P C\n                                                                        3 0  0 3\nCourse Objectives\n       Provide the knowledge of principles and techniques for Big data Analytics and give an\n       exposure of the frontiers of Big data Analytics\n\nCourses Outcomes\n       Understand the importance of big data analytics and its types\n       Perform analytics on big data\n       Proficiency in big data storage and processing in Hadoop\n       Data analytics through MongoDB\n       Data analytics through R\n\nUNIT - I\nTypes of Digital data: Classification of Digital Data,\nIntroduction to Big Data: Evolution of Big Data, definition of",
+        "similarity": 0.5093
+      },
+      {
+        "id": "P69C1",
+        "page": 69,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                   AD502PC: INTRODUCTION TO DATA SCIENCE\n\nB.Tech. III Year I Sem.                                                L T  P C\n                                                                        3  0  0  3\nCourse Objectives:\n       Learn concepts, techniques and tools they need to deal with various facets of data science\n         practice, including data collection and integration\n       Understand the basic types of data and basic statistics\n       Identify the importance of data reduction and data visualization techniques\n\nCourse Outcomes:\n       Understand basic terms of statistical modeling and data science\n       Implementation of R programming concepts\n        utilize R elements for data visualization and prediction\n\nUNIT - I\nIntroduction\nDefinition of Data Science- Big Data and Data",
+        "similarity": 0.4974
+      },
+      {
+        "id": "P106C1",
+        "page": 106,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                AD70PC: INTRODUCTION TO PREDICTIVE ANALYTICS\n\nB.Tech. IV Year I Sem.                                                L T P C\n                                                                        2 0  0  2\nCourse Objectives:\n      The course deals with approaches and techniques related to prediction and forecasting\n\nCourse Outcomes:\n       Understand predictive analytics concepts and techniques.\n       Evaluate the value of statistical significance in the context of predictive analytics.\n       Understand and implement sampling techniques for managing large datasets.\n       Apply various predictive modeling techniques and make informed decisions based on model\n       outcomes.\n\nUNIT - I\nIntroduction: Overview of Predictive Analytics, Setting Up the Problem- Predictive\nAnalytics Processing Steps: CRISP-DM, Defining Data for Predictive Modeling, Defining",
+        "similarity": 0.4973
+      }
+    ],
+    "status": "refusal",
+    "seconds": 3.517,
+    "host_peak_mib": 1983.42,
+    "host_delta_mib": 1.75
+  },
+  "H06": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "Applied Physics lab is carried out in semester 3. It has a total of 14 credits with 3 practical hours.\n\nPython Programming Lab is carried out in semester 2. It has a total of 12 credits with 6 practical hours.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P32C1",
+        "page": 32,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                 CS206ES: PYTHON PROGRAMMING LABORATORY\n\nB.Tech. I Year II Sem.                                                L T P C\n                                                                        0 1  2  2\nCourse Objectives:\n      To install and run the Python interpreter\n      To learn control structures.\n      To Understand Lists, Dictionaries in python\n      To Handle Strings and Files in Python\n\nCourse Outcomes: After completion of the course, the student should be able to\n   ●  Develop the application specific codes using python.\n   ●  Understand Strings, Lists, Tuples and Dictionaries in Python\n   ●   Verify programs using modular approach, file I/O, Python standard library\n   ●  Implement Digital Systems using Python\n Note: The lab experiments will be like the",
+        "similarity": 0.4693
+      },
+      {
+        "id": "P1C3",
+        "page": 1,
+        "text": "4\n   3.   ME203ES   Computer Aided Engineering Graphics               1   0   4     3\n   4.    EE204ES   Basic Electrical Engineering                        2   0   0     2\n   5.    EC205ES    Electronic Devices and Circuits                     2   0   0     2\n   6.    CS206ES   Python Programming Laboratory                    0   1   2     2\n   7.   CH207BS   Engineering Chemistry Laboratory                   0   0   2     1\n   8.    EE208ES   Basic Electrical Engineering Laboratory               0   0   2     1\n   9.    CS209ES    IT Workshop                                    0   0   2     1\n                                                                    Total  11  3  12    20\n\nII YEAR I SEMESTER\n          Course\n  S. No.                            Course Title                 L   T  P   Credits\n          Code\n   1    AD301PC   Mathematical and Statistical Foundations            3    1   0     4\n   2    AD302PC    Digital Electronics                              3    0   0     3\n   3    AD303PC   Data Structures                                3    0   0",
+        "similarity": 0.4494
+      },
+      {
+        "id": "P3C2",
+        "page": 3,
+        "text": "Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.                             Course Title                 L   T   P    Credits\n           Code\n    1                    Professional Elective - V                         3   0   0      3\n    2                    Professional Elective – VI                        3   0    0      3\n    3               Open Elective – III                              3   0   0      3\n    4                     Project Stage – II including Seminar                0   0   22     11\n                                                                    Total   9   0   22     20\n\n*MC – Satisfactory/Unsatisfactory\n\n#Skill Course - 1 credit with 2 Practical Hours\n\nProfessional Elective-I\n AD511PE      Graph Theory\n AD512PE      Advanced Computer Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information",
+        "similarity": 0.417
+      }
+    ],
+    "status": "unverified",
+    "seconds": 7.936,
+    "host_peak_mib": 1986.96,
+    "host_delta_mib": 4.38
+  },
+  "U02": {
+    "answer": "Not found in the document.",
+    "raw_answer": "Not found in the document.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P84C1",
+        "page": 84,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n    strategies, answering strategies, interview through tele-conference & video-conference and Mock\n    Interviews.\n\n4. MINIMUM REQUIREMENT:\nThe Advanced English Communication Skills (AECS) Laboratory shall have the following infrastructural\nfacilities to accommodate at least 35 students in the lab:\n       Spacious room with appropriate acoustics.\n      Round Tables with movable chairs\n       Audio-visual aids\n      LCD Projector\n       Public Address system\n      P – IV Processor, Hard Disk – 80 GB, RAM–512 MB Minimum, Speed – 2.8 GHZ\n       T. V, a digital stereo & Camcorder\n      Headphones of High quality\n\n5. SUGGESTED SOFTWARE:\n  The software consisting of the prescribed topics elaborated above should be",
+        "similarity": 0.3763
+      },
+      {
+        "id": "P21C1",
+        "page": 21,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n\n1.  Computer Assisted Language Learning (CALL) Lab:\nThe Computer Assisted Language Learning Lab has to accommodate 40 students with 40 systems,\nwith one Master Console, LAN facility and English language learning software for self- study by\nstudents.\nSystem Requirement (Hardware component):\nComputer network with LAN  facility (minimum 40 systems with multimedia) with the following\nspecifications:\n             i)      Computers with Suitable Configuration\n              ii)      High Fidelity Headphones\n\n2.  Interactive Communication Skills (ICS) Lab :\n   The Interactive Communication Skills Lab: A Spacious room with movable chairs and audio-\n    visual aids with a Public Address System, a T. V. or LCD, a digital stereo –audio & video",
+        "similarity": 0.3539
+      },
+      {
+        "id": "P114C4",
+        "page": 114,
+        "text": "– Key\nInfrastructure\n\nUNIT - IV\nTransport-level Security: Web security considerations, Secure Socket Layer and Transport Layer\nSecurity, HTTPS, Secure Shell (SSH)\nWireless Network Security: Wireless Security, Mobile Device Security, IEEE 802.11 Wireless LAN,\nIEEE 802.11i Wireless LAN Security\n\nUNIT - V\nE-Mail Security:  Pretty Good Privacy, S/MIME IP Security: IP Security overview, IP Security\narchitecture, Authentication Header, Encapsulating security payload, Combining security associations,\nInternet Key Exchange\nCase Studies on Cryptography and security: Secure Multiparty Calculation, Virtual Elections, Single\nsign On, Secure Inter-branch Payment Transactions, Cross site Scripting Vulnerability.\n\n\n                                                          Page 114 of 145",
+        "similarity": 0.3153
+      }
+    ],
+    "status": "refusal",
+    "seconds": 5.227,
+    "host_peak_mib": 1992.61,
+    "host_delta_mib": 9.33
+  },
+  "H02": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "The total number of credits contributed by the four fourth-year project stages is 22. These credits are split as follows:\n\n- **Project Stage - II including Seminar (14 credits)**\n\n- **Total Credits: 22**\n\n- **Course Title:** AD511PE Graph Theory, AD621PE Software Testing Methodologies, AD703PC Professional Practice, AD704PC Project Stage - I",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P3C2",
+        "page": 3,
+        "text": "Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.                             Course Title                 L   T   P    Credits\n           Code\n    1                    Professional Elective - V                         3   0   0      3\n    2                    Professional Elective – VI                        3   0    0      3\n    3               Open Elective – III                              3   0   0      3\n    4                     Project Stage – II including Seminar                0   0   22     11\n                                                                    Total   9   0   22     20\n\n*MC – Satisfactory/Unsatisfactory\n\n#Skill Course - 1 credit with 2 Practical Hours\n\nProfessional Elective-I\n AD511PE      Graph Theory\n AD512PE      Advanced Computer Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information",
+        "similarity": 0.3708
+      },
+      {
+        "id": "P60C3",
+        "page": 60,
+        "text": "capability maturity model integration (CMMI). Process models: The waterfall model,\nSpiral model and Agile methodology\n\nUNIT - II\nSoftware Requirements: Functional and non-functional requirements, user requirements, system\nrequirements, interface specification, the software requirements document.\nRequirements engineering process:  Feasibility  studies, requirements  elicitation and  analysis,\nrequirements validation, requirements management.\n\nUNIT - III\nDesign Engineering: Design process and design quality, design concepts, the design model.\nCreating an architectural design: software architecture, data design, architectural styles and patterns,\narchitectural design, conceptual model of UML, basic structural modeling, class diagrams, sequence\ndiagrams, collaboration diagrams, use case diagrams, component diagrams.\n\nUNIT - IV\nTesting Strategies: A strategic approach to software testing, test strategies for conventional software,",
+        "similarity": 0.2954
+      },
+      {
+        "id": "P3C1",
+        "page": 3,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nIV YEAR I SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P    Credits\n           Code\n   1     AD701PC    Introduction to Predictive Analytics                 2    0   0      2\n   2     AD702PC   Web and Social Media Analytics                   3   0   0      3\n   3                     Professional Elective -III                         3   0   0      3\n   4                     Professional Elective -IV                         3   0    0      3\n   5                Open Elective - II                               3   0   0      3\n   6     AD703PC    Professional Practice, Law & Ethics                2   0   0      2\n   7                     Professional Elective -III Lab                      0   0   2      1\n   8     AD704PC    Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.",
+        "similarity": 0.2646
+      }
+    ],
+    "status": "unverified",
+    "seconds": 9.183,
+    "host_peak_mib": 1984.19,
+    "host_delta_mib": 0.49
+  },
+  "H08": {
+    "answer": "Not found in the document.",
+    "raw_answer": "Not found in the document.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P64C1",
+        "page": 64,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                     AD409PC: NODE JS/ REACT JS/ DJANGO\nB.Tech. II Year II Sem.                                                L T  P C\n                                                                        0  0  2  1\nPrerequisites: Object Oriented Programming through Java, HTML Basics\n\nCourse Objectives:\n   ●  To implement the static web pages using HTML and do client side validation using JavaScript.\n   ●  To design and work with databases using Java\n   ●  To develop an end to end application using java full stack.\n   ●  To introduce Node JS implementation for server side programming.\n   ●  To experiment with single page application development using React.\n\nCourse Outcomes: At the end of the course, the student will be able to,\n   ●   Build",
+        "similarity": 0.5061
+      },
+      {
+        "id": "P3C2",
+        "page": 3,
+        "text": "Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.                             Course Title                 L   T   P    Credits\n           Code\n    1                    Professional Elective - V                         3   0   0      3\n    2                    Professional Elective – VI                        3   0    0      3\n    3               Open Elective – III                              3   0   0      3\n    4                     Project Stage – II including Seminar                0   0   22     11\n                                                                    Total   9   0   22     20\n\n*MC – Satisfactory/Unsatisfactory\n\n#Skill Course - 1 credit with 2 Practical Hours\n\nProfessional Elective-I\n AD511PE      Graph Theory\n AD512PE      Advanced Computer Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information",
+        "similarity": 0.4203
+      },
+      {
+        "id": "P64C2",
+        "page": 64,
+        "text": "application development using React.\n\nCourse Outcomes: At the end of the course, the student will be able to,\n   ●   Build a custom website with HTML, CSS, and Bootstrap and little JavaScript.\n   ●  Demonstrate Advanced features of JavaScript and learn about JDBC\n   ●  Develop Server – side implementation using Java technologies like\n   ●  Develop the server – side implementation using Node JS.\n   ●  Design a Single Page Application using React.\n\nExercises:\n    1.  Build a responsive web application for shopping cart with registration, login, catalog and cart\n       pages using CSS3 features, flex and grid.\n    2.  Make the above web application responsive web application using Bootstrap framework.\n    3.  Use JavaScript for doing client",
+        "similarity": 0.3682
+      }
+    ],
+    "status": "refusal",
+    "seconds": 5.229,
+    "host_peak_mib": 1986.97,
+    "host_delta_mib": 0.0
+  },
+  "E02": {
+    "answer": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                 CS206ES: PYTHON PROGRAMMING LABORATORY\n\nB.Tech. I Year II Sem.                                                L T P C\n                                                                        0 1  2  2\nCourse Objectives:\n      To install and run the Python interpreter\n      To learn control structures.\n      To Understand Lists, Dictionaries in python\n      To Handle Strings and Files in Python\n\nCourse Outcomes: After completion of the course, the student should be able to\n   ●  Develop the application specific codes using python.\n   ●  Understand Strings, Lists, Tuples and Dictionaries in Python\n   ●   Verify programs using modular approach, file I/O, Python standard library\n   ●  Implement Digital Systems using Python\n Note: The lab experiments will be like the [P32C1]",
+    "raw_answer": "CS206ES",
+    "cited": [
+      {
+        "id": "P32C1",
+        "page": 32,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                 CS206ES: PYTHON PROGRAMMING LABORATORY\n\nB.Tech. I Year II Sem.                                                L T P C\n                                                                        0 1  2  2\nCourse Objectives:\n      To install and run the Python interpreter\n      To learn control structures.\n      To Understand Lists, Dictionaries in python\n      To Handle Strings and Files in Python\n\nCourse Outcomes: After completion of the course, the student should be able to\n   ●  Develop the application specific codes using python.\n   ●  Understand Strings, Lists, Tuples and Dictionaries in Python\n   ●   Verify programs using modular approach, file I/O, Python standard library\n   ●  Implement Digital Systems using Python\n Note: The lab experiments will be like the",
+        "similarity": 0.6999
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "P32C1",
+        "page": 32,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                 CS206ES: PYTHON PROGRAMMING LABORATORY\n\nB.Tech. I Year II Sem.                                                L T P C\n                                                                        0 1  2  2\nCourse Objectives:\n      To install and run the Python interpreter\n      To learn control structures.\n      To Understand Lists, Dictionaries in python\n      To Handle Strings and Files in Python\n\nCourse Outcomes: After completion of the course, the student should be able to\n   ●  Develop the application specific codes using python.\n   ●  Understand Strings, Lists, Tuples and Dictionaries in Python\n   ●   Verify programs using modular approach, file I/O, Python standard library\n   ●  Implement Digital Systems using Python\n Note: The lab experiments will be like the",
+        "similarity": 0.6999
+      },
+      {
+        "id": "P34C1",
+        "page": 34,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nTEXT BOOKS:\n    1.  Supercharged Python: Take your code to the next level, Overland\n    2.  Learning Python, Mark Lutz, O'reilly\n\nREFERENCE BOOKS:\n    1.  Python for Data Science, Dr. Mohd. Abdul Hameed, Wiley Publications - 1st Ed. 2021.\n    2.  Python Programming: A Modern Approach, Vamsi Kurama, Pearson\n    3.  Python Programming A Modular Approach with Graphics, Database, Mobile, and Web\n        Applications, Sheetal Taneja, Naveen Kumar, Pearson\n    4.  Programming with Python, A User’s Book, Michael Dawson, Cengage Learning, India Edition\n    5.  Think Python, Allen Downey, Green Tea Press\n    6.  Core Python Programming, W. Chun, Pearson\n    7.  Introduction to Python, Kenneth A. Lambert, Cengage\n\n\n\n\n\n                                                           Page 34 of",
+        "similarity": 0.562
+      },
+      {
+        "id": "P34C2",
+        "page": 34,
+        "text": "Tea Press\n    6.  Core Python Programming, W. Chun, Pearson\n    7.  Introduction to Python, Kenneth A. Lambert, Cengage\n\n\n\n\n\n                                                           Page 34 of 145",
+        "similarity": 0.5509
+      }
+    ],
+    "status": "excerpt",
+    "seconds": 4.456,
+    "host_peak_mib": 1991.17,
+    "host_delta_mib": 4.23
+  },
+  "H05": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "Prerequisites:\n 1. A course on “Computer Programming and Data Structures”.\n 2. A course on “Computer Organization and Architecture”.\n\nCo-requisite: A course on “Operating Systems”.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P62C1",
+        "page": 62,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                      AD406PC: OPERATING SYSTEMS LAB\n\nB.Tech. II Year II Sem.                                                L T  P C\n                                                                        0  0  2  1\nPrerequisites: A course on “Programming for Problem Solving”, A course on “Computer Organization\nand Architecture”.\n\nCo-requisite: A course on “Operating Systems”.\n\nCourse Objectives:\n      To provide an understanding of the design aspects of operating system concepts through\n        simulation\n       Introduce basic Unix commands, system call interface for process management, interprocess\n       communication and I/O in Unix\n\nCourse Outcomes:\n   ●  Simulate  and  implement  operating  system  concepts  such  as  scheduling,  deadlock\n      management, file management and memory management.\n   ●  Able to implement C programs using Unix system calls\n\nList",
+        "similarity": 0.5451
+      },
+      {
+        "id": "P58C1",
+        "page": 58,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                        AD404PC: OPERATING SYSTEMS\nB.Tech. II Year II Sem.                                                L T  P C\n                                                                        3  0  0  3\nPrerequisites:\n    1.  A course on “Computer Programming and Data Structures”.\n    2.  A course on “Computer Organization and Architecture”.\n\nCourse Objectives:\n   ●   Introduce operating system concepts (i.e., processes, threads, scheduling, synchronization,\n        deadlocks, memory management, file and I/O subsystems and protection)\n   ●   Introduce the issues to be considered in the design and development of operating system\n   ●   Introduce basic Unix commands, system call interface for process management, interprocess\n       communication and I/O in Unix\n\nCourse Outcomes:\n   ●    Will be able to control access to a computer and the files",
+        "similarity": 0.5197
+      },
+      {
+        "id": "P58C2",
+        "page": 58,
+        "text": "communication and I/O in Unix\n\nCourse Outcomes:\n   ●    Will be able to control access to a computer and the files that may be shared\n   ●   Demonstrate the knowledge of the components of computers and their respective roles in\n       computing.\n   ●    Ability to recognize and resolve user problems with standard operating environments.\n   ●   Gain  practical  knowledge  of how  programming  languages,  operating  systems, and\n        architectures interact and how to use each effectively.\n\nUNIT - I\nOperating System  - Introduction, Structures  - Simple Batch, Multiprogrammed, Time-shared,\nPersonal Computer,  Parallel,  Distributed  Systems,  Real-Time  Systems, System components,\nOperating System services, System Calls\nProcess  - Process concepts and scheduling, Operations on processes, Cooperating Processes,\nThreads\n\nUNIT",
+        "similarity": 0.4934
+      }
+    ],
+    "status": "unverified",
+    "seconds": 4.722,
+    "host_peak_mib": 2004.75,
+    "host_delta_mib": 1.97
+  },
+  "U03": {
+    "answer": "Not found in the document.",
+    "raw_answer": "Not found in the document.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P1C1",
+        "page": 1,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n         JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY HYDERABAD\n                B.Tech. in ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\n             COURSE STRUCTURE & SYLLABUS (R22 Regulations)\n                             Applicable from AY 2022-23 Batch\n\nI YEAR I SEMESTER\n    S.    Course                      Course                   L  T  P   Credits\n   No.    Code\n   1.   MA101BS   Matrices and Calculus                             3   1   0     4\n   2.    PH102BS   Applied Physics                                  3   1   0     4\n   3.    CS103ES   Programming for Problem Solving                    3   0   0     3\n   4.   ME104ES   Engineering Workshop                            0   1   3     2.5\n   5.   EN105HS   English for Skill Enhancement                       2   0   0     2\n   6.    CS106ES   Elements of Computer Science & Engineering          0   0   2     1\n   7.    PH107BS   Applied Physics Laboratory                         0   0   3     1.5",
+        "similarity": 0.4003
+      },
+      {
+        "id": "P2C4",
+        "page": 2,
+        "text": "AD603PC    Big Data Analytics                              3   0   0      3\n   4                     Professional Elective – II                         3   0   0      3\n   5                Open Elective-I                                3   0   0      3\n   6     AD604PC   Machine Learning Lab                           0   0   3      1.5\n   7     AD605PC    Big Data Analytics Lab                           0   0   3      1.5\n   8     AD606PC     Industrial Oriented Mini Project/ Internship/Skill\n                                                                  0   0   4      2\n                      Development Course (UI design-Flutter)\n   9      *MC609     Environmental Science                          3   0   0      0\n                                                                    Total  18   0   10     20\n\nEnvironmental Science in III Yr II Sem Should be Registered by Lateral Entry Students Only.\n\n\n\n\n                                                            Page 2 of 145",
+        "similarity": 0.387
+      },
+      {
+        "id": "P2C1",
+        "page": 2,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nII YEAR II SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P   Credits\n           Code\n   1     AD401PC    Discrete Mathematics                           3    0   0      3\n   2     AD402PC    Introduction to Artificial Intelligence                 3    0   0      3\n   3     AD403PC    Database Management Systems                  3   0   0      3\n   4     AD404PC    Operating Systems                             3    0   0      3\n   5     AD405PC    Software Engineering                           3   0   0      3\n   6     AD406PC    Operating Systems Lab                          0   0   2      1\n   7     AD407PC    Database Management Systems Lab               0   0   2      1\n   8     AD408PC    Real-time Research Project/Field Based Research    0   0   4      2\n                           Project\n   9     AD409PC   Node JS/ React JS/ Django                       0   0   2      1\n   10      *MC410    Gender",
+        "similarity": 0.3797
+      }
+    ],
+    "status": "refusal",
+    "seconds": 7.585,
+    "host_peak_mib": 2007.59,
+    "host_delta_mib": 11.8
+  },
+  "H04": {
+    "answer": "[P3C2] Professional Elective - V (Open Elective – III) is a part of Project Stage II including Seminar.\n[P94C1] Computer Vision: Simple Image Features, Using Computer Vision is not an elective course.\n\n[P99C1] B.Tech. AI & DS Syllabus JNTU Hyderabad has no such courses.",
+    "raw_answer": "[S1] Professional Elective - V (Open Elective – III) is a part of Project Stage II including Seminar.\n[S2] Computer Vision: Simple Image Features, Using Computer Vision is not an elective course.\n\n[S3] B.Tech. AI & DS Syllabus JNTU Hyderabad has no such courses.",
+    "cited": [
+      {
+        "id": "P3C2",
+        "page": 3,
+        "text": "Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.                             Course Title                 L   T   P    Credits\n           Code\n    1                    Professional Elective - V                         3   0   0      3\n    2                    Professional Elective – VI                        3   0    0      3\n    3               Open Elective – III                              3   0   0      3\n    4                     Project Stage – II including Seminar                0   0   22     11\n                                                                    Total   9   0   22     20\n\n*MC – Satisfactory/Unsatisfactory\n\n#Skill Course - 1 credit with 2 Practical Hours\n\nProfessional Elective-I\n AD511PE      Graph Theory\n AD512PE      Advanced Computer Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information",
+        "similarity": 0.4936
+      },
+      {
+        "id": "P94C1",
+        "page": 94,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n        AD624PE: COMPUTER VISION AND ROBOTICS (Professional Elective – II)\n\nB.Tech. III Year II Sem.                                                L T P C\n                                                                        3  0 0  3\nPre-Requisites: Linear Algebra and Probability.\nCourse Objectives:\n      To understand the Fundamental Concepts Related To sources, shadows and shading\n      To understand the The Geometry of Multiple Views\n\nCourse Outcomes:\n       Implement fundamental image processing techniques required for computer vision\n       Implement boundary tracking techniques\n       Apply chain codes and other region descriptors, Hough Transform for line, circle, and ellipse\n        detections.\n       Apply 3D vision techniques and Implement motion related techniques.\n       Develop applications using computer vision techniques.\n\nUNIT -",
+        "similarity": 0.4572
+      },
+      {
+        "id": "P99C1",
+        "page": 99,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nComputer Vision: Simple Image Features, Using Computer Vision\n\nTEXT BOOKS:\n    1.   “Artificial Intelligence a Modern Approach”, Fourth Edition, Stuart J. Russell & Peter Norvig –\n       Pearson.\n\nREFERENCE BOOKS:\n    1.   “Artificial Intelligence”, Elaine Rich, Kevin Knight & Shivashankar B Nair – McGraw  Hill\n        Education.\n    2.   Artificial Intelligence, 3rd Edn, E. Rich and K. Knight (TMH)\n    3.   Artificial Intelligence, 3rd Edn., Patrick Henny Winston, Pearson Education.\n    4.   Artificial Intelligence, Shivani Goel, Pearson Education.\n    5.   Artificial Intelligence and Expert systems – Patterson, Pearson Education\n\n\n\n\n\n                                                           Page 99 of 145",
+        "similarity": 0.4323
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "P3C2",
+        "page": 3,
+        "text": "Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.                             Course Title                 L   T   P    Credits\n           Code\n    1                    Professional Elective - V                         3   0   0      3\n    2                    Professional Elective – VI                        3   0    0      3\n    3               Open Elective – III                              3   0   0      3\n    4                     Project Stage – II including Seminar                0   0   22     11\n                                                                    Total   9   0   22     20\n\n*MC – Satisfactory/Unsatisfactory\n\n#Skill Course - 1 credit with 2 Practical Hours\n\nProfessional Elective-I\n AD511PE      Graph Theory\n AD512PE      Advanced Computer Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information",
+        "similarity": 0.4936
+      },
+      {
+        "id": "P94C1",
+        "page": 94,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n        AD624PE: COMPUTER VISION AND ROBOTICS (Professional Elective – II)\n\nB.Tech. III Year II Sem.                                                L T P C\n                                                                        3  0 0  3\nPre-Requisites: Linear Algebra and Probability.\nCourse Objectives:\n      To understand the Fundamental Concepts Related To sources, shadows and shading\n      To understand the The Geometry of Multiple Views\n\nCourse Outcomes:\n       Implement fundamental image processing techniques required for computer vision\n       Implement boundary tracking techniques\n       Apply chain codes and other region descriptors, Hough Transform for line, circle, and ellipse\n        detections.\n       Apply 3D vision techniques and Implement motion related techniques.\n       Develop applications using computer vision techniques.\n\nUNIT -",
+        "similarity": 0.4572
+      },
+      {
+        "id": "P99C1",
+        "page": 99,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nComputer Vision: Simple Image Features, Using Computer Vision\n\nTEXT BOOKS:\n    1.   “Artificial Intelligence a Modern Approach”, Fourth Edition, Stuart J. Russell & Peter Norvig –\n       Pearson.\n\nREFERENCE BOOKS:\n    1.   “Artificial Intelligence”, Elaine Rich, Kevin Knight & Shivashankar B Nair – McGraw  Hill\n        Education.\n    2.   Artificial Intelligence, 3rd Edn, E. Rich and K. Knight (TMH)\n    3.   Artificial Intelligence, 3rd Edn., Patrick Henny Winston, Pearson Education.\n    4.   Artificial Intelligence, Shivani Goel, Pearson Education.\n    5.   Artificial Intelligence and Expert systems – Patterson, Pearson Education\n\n\n\n\n\n                                                           Page 99 of 145",
+        "similarity": 0.4323
+      }
+    ],
+    "status": "answered",
+    "seconds": 9.666,
+    "host_peak_mib": 2010.67,
+    "host_delta_mib": 11.7
+  },
+  "E03": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "Engineering Workshop carries 3 credits.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P3C2",
+        "page": 3,
+        "text": "Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.                             Course Title                 L   T   P    Credits\n           Code\n    1                    Professional Elective - V                         3   0   0      3\n    2                    Professional Elective – VI                        3   0    0      3\n    3               Open Elective – III                              3   0   0      3\n    4                     Project Stage – II including Seminar                0   0   22     11\n                                                                    Total   9   0   22     20\n\n*MC – Satisfactory/Unsatisfactory\n\n#Skill Course - 1 credit with 2 Practical Hours\n\nProfessional Elective-I\n AD511PE      Graph Theory\n AD512PE      Advanced Computer Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information",
+        "similarity": 0.4821
+      },
+      {
+        "id": "P11C2",
+        "page": 11,
+        "text": "and safety at work place.\n         It explains the construction, function, use and application of different working tools, equipment\n      and machines.\n      To study commonly used carpentry joints.\n      To have practical exposure to various welding and joining processes.\n       Identify and use marking out tools, hand tools, measuring equipment and to work to prescribed\n        tolerances.\n\nCourse Outcomes: At the end of the course, the student will be able to:\n       Study and practice on machine tools and their operations\n       Practice on manufacturing of components using workshop trades including pluming, fitting,\n        carpentry, foundry, house wiring and welding.\n       Identify and apply suitable tools for different trades of Engineering processes",
+        "similarity": 0.3899
+      },
+      {
+        "id": "P11C1",
+        "page": 11,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                      ME104ES: ENGINEERING WORKSHOP\n\nB.Tech. I Year I Sem.                                                 L T P C\n                                                                        0 1  3  2.5\nPre-requisites: Practical skill\n\nCourse Objectives:\n      To Study of different hand operated power tools, uses and their demonstration.\n      To gain a good basic working knowledge required for the production of various engineering\n        products.\n      To provide hands on experience about use of different engineering materials, tools, equipments\n      and processes those are common in the engineering field.\n      To develop a right attitude, team working, precision and safety at work place.\n         It explains the construction, function, use and application of different working tools, equipment\n      and",
+        "similarity": 0.3811
+      }
+    ],
+    "status": "unverified",
+    "seconds": 3.482,
+    "host_peak_mib": 2000.04,
+    "host_delta_mib": 1.78
+  },
+  "U04": {
+    "answer": "Not found in the document.",
+    "raw_answer": "Not found in the document.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P2C4",
+        "page": 2,
+        "text": "AD603PC    Big Data Analytics                              3   0   0      3\n   4                     Professional Elective – II                         3   0   0      3\n   5                Open Elective-I                                3   0   0      3\n   6     AD604PC   Machine Learning Lab                           0   0   3      1.5\n   7     AD605PC    Big Data Analytics Lab                           0   0   3      1.5\n   8     AD606PC     Industrial Oriented Mini Project/ Internship/Skill\n                                                                  0   0   4      2\n                      Development Course (UI design-Flutter)\n   9      *MC609     Environmental Science                          3   0   0      0\n                                                                    Total  18   0   10     20\n\nEnvironmental Science in III Yr II Sem Should be Registered by Lateral Entry Students Only.\n\n\n\n\n                                                            Page 2 of 145",
+        "similarity": 0.4096
+      },
+      {
+        "id": "P1C1",
+        "page": 1,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n         JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY HYDERABAD\n                B.Tech. in ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\n             COURSE STRUCTURE & SYLLABUS (R22 Regulations)\n                             Applicable from AY 2022-23 Batch\n\nI YEAR I SEMESTER\n    S.    Course                      Course                   L  T  P   Credits\n   No.    Code\n   1.   MA101BS   Matrices and Calculus                             3   1   0     4\n   2.    PH102BS   Applied Physics                                  3   1   0     4\n   3.    CS103ES   Programming for Problem Solving                    3   0   0     3\n   4.   ME104ES   Engineering Workshop                            0   1   3     2.5\n   5.   EN105HS   English for Skill Enhancement                       2   0   0     2\n   6.    CS106ES   Elements of Computer Science & Engineering          0   0   2     1\n   7.    PH107BS   Applied Physics Laboratory                         0   0   3     1.5",
+        "similarity": 0.3954
+      },
+      {
+        "id": "P3C1",
+        "page": 3,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nIV YEAR I SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P    Credits\n           Code\n   1     AD701PC    Introduction to Predictive Analytics                 2    0   0      2\n   2     AD702PC   Web and Social Media Analytics                   3   0   0      3\n   3                     Professional Elective -III                         3   0   0      3\n   4                     Professional Elective -IV                         3   0    0      3\n   5                Open Elective - II                               3   0   0      3\n   6     AD703PC    Professional Practice, Law & Ethics                2   0   0      2\n   7                     Professional Elective -III Lab                      0   0   2      1\n   8     AD704PC    Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.",
+        "similarity": 0.3951
+      }
+    ],
+    "status": "refusal",
+    "seconds": 7.569,
+    "host_peak_mib": 2018.61,
+    "host_delta_mib": 17.75
+  },
+  "E05": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "AD702PC",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P131C1",
+        "page": 131,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n           AD851PE: SOCIAL NETWORK ANALYSIS (Professional Elective – V)\n\nB.Tech. IV Year II Sem.                                                L T P C\n                                                                        3 0  0  3\nPrerequisites\n      Web Technologies\n      Computer Networks\n       Data Warehousing and Data Mining\n\nCourse Objectives\n       Understand the concepts of social media\n       Learn the mechanisms for social network analysis\n       Analysis of widely used services such as email, Wikis, Twitter, flickr, YouTube, etc.\n\nCourse Outcomes\n        Ability to construct social network maps easily\n       Gain skills in tracking the content flow through the social media\n       Understand NodeXL use to perform social network analysis\n\nUNIT - I\nIntroduction: Social Media",
+        "similarity": 0.6464
+      },
+      {
+        "id": "P107C1",
+        "page": 107,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                  AD702PC: WEB AND SOCIAL MEDIA ANALYTICS\nB.Tech. IV Year I Sem.                                                L T P C\n                                                                        3 0  0  3\nCourse Objectives:\n       Exposure to various web and social media analytic techniques.\n\nCourse Outcomes:\n      Knowledge on decision support systems\n       Apply natural language processing concepts on text analytics\n       Understand sentiment analysis\n      Knowledge on search engine optimization and web analytics\n\nUNIT - I\nAn Overview of Business Intelligence, Analytics, and Decision Support\nAnalytics to Manage a Vaccine Supply Chain Effectively and Safely, Changing Business Environments\nand Computerized Decision Support, Information Systems Support for Decision Making, The Concept\nof Decision Support Systems",
+        "similarity": 0.6425
+      },
+      {
+        "id": "P107C3",
+        "page": 107,
+        "text": "Analytics, Web Mining\nSecurity First Insurance Deepens Connection with Policyholders, Web Mining Overview, Web Content\nand Web Structure Mining, Search Engines, Search Engine Optimization, Web Usage Mining (Web\nAnalytics), Web Analytics Maturity Model and Web Analytics Tools\n\nUNIT - V\nSocial Analytics and Social Network Analysis\nSocial Analytics and Social Network Analysis, Social Media Definitions and Concepts, Social Media\nAnalytics\nPrescriptive Analytics - Optimization and Multi-Criteria Systems:\nMultiple Goals, Sensitivity Analysis, What-If Analysis, and Goal Seeking\n\nTEXT BOOK:\n    1.  Ramesh Sharda, Dursun Delen, Efraim Turban, Business Intelligence and Analytics: Systems\n         for Decision Support, Pearson Education\nREFERENCE BOOKS:\n    1.  Rajiv   Sabherwal,    Irma   Becerra-       Fernandez,”    Business Intelligence–\n        Practice, Technologies and Management”, John",
+        "similarity": 0.5535
+      }
+    ],
+    "status": "unverified",
+    "seconds": 6.711,
+    "host_peak_mib": 2013.12,
+    "host_delta_mib": 0.55
+  },
+  "U05": {
+    "answer": "Not found in the document.",
+    "raw_answer": "Not found in the document.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P2C4",
+        "page": 2,
+        "text": "AD603PC    Big Data Analytics                              3   0   0      3\n   4                     Professional Elective – II                         3   0   0      3\n   5                Open Elective-I                                3   0   0      3\n   6     AD604PC   Machine Learning Lab                           0   0   3      1.5\n   7     AD605PC    Big Data Analytics Lab                           0   0   3      1.5\n   8     AD606PC     Industrial Oriented Mini Project/ Internship/Skill\n                                                                  0   0   4      2\n                      Development Course (UI design-Flutter)\n   9      *MC609     Environmental Science                          3   0   0      0\n                                                                    Total  18   0   10     20\n\nEnvironmental Science in III Yr II Sem Should be Registered by Lateral Entry Students Only.\n\n\n\n\n                                                            Page 2 of 145",
+        "similarity": 0.3183
+      },
+      {
+        "id": "P3C1",
+        "page": 3,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nIV YEAR I SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P    Credits\n           Code\n   1     AD701PC    Introduction to Predictive Analytics                 2    0   0      2\n   2     AD702PC   Web and Social Media Analytics                   3   0   0      3\n   3                     Professional Elective -III                         3   0   0      3\n   4                     Professional Elective -IV                         3   0    0      3\n   5                Open Elective - II                               3   0   0      3\n   6     AD703PC    Professional Practice, Law & Ethics                2   0   0      2\n   7                     Professional Elective -III Lab                      0   0   2      1\n   8     AD704PC    Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.",
+        "similarity": 0.316
+      },
+      {
+        "id": "P1C1",
+        "page": 1,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n         JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY HYDERABAD\n                B.Tech. in ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\n             COURSE STRUCTURE & SYLLABUS (R22 Regulations)\n                             Applicable from AY 2022-23 Batch\n\nI YEAR I SEMESTER\n    S.    Course                      Course                   L  T  P   Credits\n   No.    Code\n   1.   MA101BS   Matrices and Calculus                             3   1   0     4\n   2.    PH102BS   Applied Physics                                  3   1   0     4\n   3.    CS103ES   Programming for Problem Solving                    3   0   0     3\n   4.   ME104ES   Engineering Workshop                            0   1   3     2.5\n   5.   EN105HS   English for Skill Enhancement                       2   0   0     2\n   6.    CS106ES   Elements of Computer Science & Engineering          0   0   2     1\n   7.    PH107BS   Applied Physics Laboratory                         0   0   3     1.5",
+        "similarity": 0.2835
+      }
+    ],
+    "status": "refusal",
+    "seconds": 7.597,
+    "host_peak_mib": 2001.67,
+    "host_delta_mib": 0.66
+  },
+  "E08": {
+    "answer": "AD407PC Database Management Systems Lab [P2C1]",
+    "raw_answer": "AD407PC Database Management Systems Lab",
+    "cited": [
+      {
+        "id": "P2C1",
+        "page": 2,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nII YEAR II SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P   Credits\n           Code\n   1     AD401PC    Discrete Mathematics                           3    0   0      3\n   2     AD402PC    Introduction to Artificial Intelligence                 3    0   0      3\n   3     AD403PC    Database Management Systems                  3   0   0      3\n   4     AD404PC    Operating Systems                             3    0   0      3\n   5     AD405PC    Software Engineering                           3   0   0      3\n   6     AD406PC    Operating Systems Lab                          0   0   2      1\n   7     AD407PC    Database Management Systems Lab               0   0   2      1\n   8     AD408PC    Real-time Research Project/Field Based Research    0   0   4      2\n                           Project\n   9     AD409PC   Node JS/ React JS/ Django                       0   0   2      1\n   10      *MC410    Gender",
+        "similarity": 0.3907
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "P63C1",
+        "page": 63,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n                AD407PC: DATABASE MANAGEMENT SYSTEMS LAB\n\nB.Tech. II Year II Sem.                                                L T  P C\n                                                                        0  0  2  1\nCo-requisites: “Database Management Systems”.\n\nCourse Objectives:\n       Introduce ER data model, database design and normalization\n       Learn SQL basics for data definition and data manipulation\n\nCourse Outcomes:\n   ●  Design database schema for a given application and apply normalization\n   ●   Acquire skills in using SQL commands for data definition and data manipulation.\n   ●  Develop solutions for database applications using procedures, cursors and triggers\n\nList of Experiments:\n1. Concept design with E-R Model\n2. Relational Model\n3. Normalization\n4. Practicing DDL commands\n5. Practicing DML commands",
+        "similarity": 0.4102
+      },
+      {
+        "id": "P2C1",
+        "page": 2,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nII YEAR II SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P   Credits\n           Code\n   1     AD401PC    Discrete Mathematics                           3    0   0      3\n   2     AD402PC    Introduction to Artificial Intelligence                 3    0   0      3\n   3     AD403PC    Database Management Systems                  3   0   0      3\n   4     AD404PC    Operating Systems                             3    0   0      3\n   5     AD405PC    Software Engineering                           3   0   0      3\n   6     AD406PC    Operating Systems Lab                          0   0   2      1\n   7     AD407PC    Database Management Systems Lab               0   0   2      1\n   8     AD408PC    Real-time Research Project/Field Based Research    0   0   4      2\n                           Project\n   9     AD409PC   Node JS/ React JS/ Django                       0   0   2      1\n   10      *MC410    Gender",
+        "similarity": 0.3907
+      },
+      {
+        "id": "P56C2",
+        "page": 56,
+        "text": "forms\n   ●  Master the basics of SQL for retrieval and management of data.\n   ●  Be acquainted with the basics of transaction processing and concurrency control.\n   ●   Familiarity with database storage structures and access techniques\n\nUNIT - I\nDatabase System Applications: A Historical Perspective, File Systems versus a DBMS, the Data\nModel, Levels of Abstraction in a DBMS, Data Independence, Structure of a DBMS\nIntroduction to Database Design: Database Design and ER Diagrams, Entities, Attributes, and Entity\nSets, Relationships and Relationship Sets, Additional Features of the ER Model, Conceptual Design\nWith the ER Model\n\nUNIT - II\nIntroduction  to the  Relational Model:  Integrity  constraint  over  relations,  enforcing  integrity\nconstraints, querying relational",
+        "similarity": 0.385
+      }
+    ],
+    "status": "excerpt",
+    "seconds": 7.11,
+    "host_peak_mib": 2009.07,
+    "host_delta_mib": 8.66
+  },
+  "E09": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "B.Tech. IV Year II Sem. L T P C",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P132C1",
+        "page": 132,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n         AD852PE: FEDERATED MACHINE LEARNING (Professional Elective – V)\n\nB.Tech. IV Year II Sem.                                                L T P C\n                                                                        3 0  0  3\nPrerequisites\n      The prerequisite knowledge for this course includes machine learning, basic computer\n       systems and basic programming skills.\nCourse Objectives\n       Understand the key concepts and issues behind Federated Learning\n       Get familiar with key theoretical results of Federated Learning\nCourse Outcomes\n       Understand the basics on privacy-preserving ML\n       Analyze the key concepts of Distributed ML and FL\n       Understand the key concepts and applications of Horizontal FL and Vertical FL\n       Motivates the intensive mechanism design for FL\n    ",
+        "similarity": 0.6477
+      },
+      {
+        "id": "P132C2",
+        "page": 132,
+        "text": "the key concepts and applications of Horizontal FL and Vertical FL\n       Motivates the intensive mechanism design for FL\n       Analyze the concepts of federated reinforcement learning\n\nUNIT - I\nIntroduction: Motivation, Federated Learning as a Solution, The Definition of Federated Learning,\nCategories of Federated Learning, Current Development in Federated Learning, Research Issues in\nFederated Learning, Open-Source Projects, Standardization Efforts, The Federated AI Ecosystem\nBackground: Privacy-Preserving Machine Learning, PPML and Secure ML, Threat and Security\nModels, Privacy Threat Models, Adversary and Security Models, Privacy Preservation Techniques,\nSecure Multi-Party Computation, Homomorphic Encryption, Differential Privacy\n\nUNIT - II\nDistributed Machine Learning: Introduction to DML, The Definition of DML, DML Platforms, Scalability-\nMotivated",
+        "similarity": 0.6081
+      },
+      {
+        "id": "P132C4",
+        "page": 132,
+        "text": "Vertical Federated\nLearning: The Definition of VFL, Architecture of VFL, Algorithms of VFL, Secure Federated Linear\nRegression, Secure Federated Tree-Boosting\n\nUNIT - IV\nFederated Transfer Learning: Heterogeneous Federated Learning, Federated Transfer Learning, The\nFTL Framework, Additively Homomorphic Encryption, The FTL Training Process, The FTL Prediction\nProcess, Security Analysis, Secret Sharing-Based FTL Incentive Mechanism Design for Federated\nLearning: Paying for Contributions, Profit- Sharing Games, Reverse Auctions, A Fairness-Aware Profit\nSharing Framework, Modeling Contribution, Modeling Cost, Modeling Regret, Modeling Temporal\nRegret, The Policy Orchestrator, Computing Payoff Weightage\n\nUNIT - V\nFederated Learning for Vision, Language, and Recommendation: Federated Learning for Computer\nVision, Federated CV, Federated Learning  for NLP, Federated NLP, Federated Learning",
+        "similarity": 0.5687
+      }
+    ],
+    "status": "unverified",
+    "seconds": 3.745,
+    "host_peak_mib": 2012.89,
+    "host_delta_mib": 11.84
+  },
+  "E01": {
+    "answer": "I couldn't verify an answer from these passages. Try a course code or open the search results.",
+    "raw_answer": "AY 2022-23 Batch",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P3C1",
+        "page": 3,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nIV YEAR I SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P    Credits\n           Code\n   1     AD701PC    Introduction to Predictive Analytics                 2    0   0      2\n   2     AD702PC   Web and Social Media Analytics                   3   0   0      3\n   3                     Professional Elective -III                         3   0   0      3\n   4                     Professional Elective -IV                         3   0    0      3\n   5                Open Elective - II                               3   0   0      3\n   6     AD703PC    Professional Practice, Law & Ethics                2   0   0      2\n   7                     Professional Elective -III Lab                      0   0   2      1\n   8     AD704PC    Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.",
+        "similarity": 0.4291
+      },
+      {
+        "id": "P1C1",
+        "page": 1,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n         JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY HYDERABAD\n                B.Tech. in ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\n             COURSE STRUCTURE & SYLLABUS (R22 Regulations)\n                             Applicable from AY 2022-23 Batch\n\nI YEAR I SEMESTER\n    S.    Course                      Course                   L  T  P   Credits\n   No.    Code\n   1.   MA101BS   Matrices and Calculus                             3   1   0     4\n   2.    PH102BS   Applied Physics                                  3   1   0     4\n   3.    CS103ES   Programming for Problem Solving                    3   0   0     3\n   4.   ME104ES   Engineering Workshop                            0   1   3     2.5\n   5.   EN105HS   English for Skill Enhancement                       2   0   0     2\n   6.    CS106ES   Elements of Computer Science & Engineering          0   0   2     1\n   7.    PH107BS   Applied Physics Laboratory                         0   0   3     1.5",
+        "similarity": 0.4013
+      },
+      {
+        "id": "P3C2",
+        "page": 3,
+        "text": "Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.                             Course Title                 L   T   P    Credits\n           Code\n    1                    Professional Elective - V                         3   0   0      3\n    2                    Professional Elective – VI                        3   0    0      3\n    3               Open Elective – III                              3   0   0      3\n    4                     Project Stage – II including Seminar                0   0   22     11\n                                                                    Total   9   0   22     20\n\n*MC – Satisfactory/Unsatisfactory\n\n#Skill Course - 1 credit with 2 Practical Hours\n\nProfessional Elective-I\n AD511PE      Graph Theory\n AD512PE      Advanced Computer Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information",
+        "similarity": 0.3936
+      }
+    ],
+    "status": "unverified",
+    "seconds": 6.581,
+    "host_peak_mib": 2015.67,
+    "host_delta_mib": 7.51
+  },
+  "E04": {
+    "answer": "II YEAR II SEMESTER [P2C1]",
+    "raw_answer": "II YEAR II SEMESTER",
+    "cited": [
+      {
+        "id": "P2C1",
+        "page": 2,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nII YEAR II SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P   Credits\n           Code\n   1     AD401PC    Discrete Mathematics                           3    0   0      3\n   2     AD402PC    Introduction to Artificial Intelligence                 3    0   0      3\n   3     AD403PC    Database Management Systems                  3   0   0      3\n   4     AD404PC    Operating Systems                             3    0   0      3\n   5     AD405PC    Software Engineering                           3   0   0      3\n   6     AD406PC    Operating Systems Lab                          0   0   2      1\n   7     AD407PC    Database Management Systems Lab               0   0   2      1\n   8     AD408PC    Real-time Research Project/Field Based Research    0   0   4      2\n                           Project\n   9     AD409PC   Node JS/ React JS/ Django                       0   0   2      1\n   10      *MC410    Gender",
+        "similarity": 0.5702
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "P2C1",
+        "page": 2,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nII YEAR II SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P   Credits\n           Code\n   1     AD401PC    Discrete Mathematics                           3    0   0      3\n   2     AD402PC    Introduction to Artificial Intelligence                 3    0   0      3\n   3     AD403PC    Database Management Systems                  3   0   0      3\n   4     AD404PC    Operating Systems                             3    0   0      3\n   5     AD405PC    Software Engineering                           3   0   0      3\n   6     AD406PC    Operating Systems Lab                          0   0   2      1\n   7     AD407PC    Database Management Systems Lab               0   0   2      1\n   8     AD408PC    Real-time Research Project/Field Based Research    0   0   4      2\n                           Project\n   9     AD409PC   Node JS/ React JS/ Django                       0   0   2      1\n   10      *MC410    Gender",
+        "similarity": 0.5702
+      },
+      {
+        "id": "P2C4",
+        "page": 2,
+        "text": "AD603PC    Big Data Analytics                              3   0   0      3\n   4                     Professional Elective – II                         3   0   0      3\n   5                Open Elective-I                                3   0   0      3\n   6     AD604PC   Machine Learning Lab                           0   0   3      1.5\n   7     AD605PC    Big Data Analytics Lab                           0   0   3      1.5\n   8     AD606PC     Industrial Oriented Mini Project/ Internship/Skill\n                                                                  0   0   4      2\n                      Development Course (UI design-Flutter)\n   9      *MC609     Environmental Science                          3   0   0      0\n                                                                    Total  18   0   10     20\n\nEnvironmental Science in III Yr II Sem Should be Registered by Lateral Entry Students Only.\n\n\n\n\n                                                            Page 2 of 145",
+        "similarity": 0.562
+      },
+      {
+        "id": "P2C3",
+        "page": 2,
+        "text": "0      3\n   6     AD505PC    Introduction to Data Science using R Lab            0    0   2      1\n   7     AD506PC   Computer Networks Lab                         0   0   2      1\n   8     EN508HS   Advanced English Communication Skills Lab         0   0   2      1\n   9     AD507PC    ETL-Kafka/Talend                              0   0   2      1\n   10      *MC510      Intellectual Property Rights                       3   0   0      0\n                                                                    Total  18   1   08     20\n\nIII YEAR II SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P   Credits\n           Code\n   1     AD601PC    Automata theory and Compiler Design              3   0   0      3\n   2     AD602PC    Machine Learning                              3   0   0      3\n   3     AD603PC    Big Data Analytics                              3   0   0      3\n   4                     Professional Elective – II                         3   0   0      3\n   5                Open Elective-I",
+        "similarity": 0.5551
+      }
+    ],
+    "status": "excerpt",
+    "seconds": 4.281,
+    "host_peak_mib": 2005.18,
+    "host_delta_mib": 0.0
+  },
+  "U01": {
+    "answer": "Not found in the document.",
+    "raw_answer": "Not found in the document.",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "P3C2",
+        "page": 3,
+        "text": "Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.                             Course Title                 L   T   P    Credits\n           Code\n    1                    Professional Elective - V                         3   0   0      3\n    2                    Professional Elective – VI                        3   0    0      3\n    3               Open Elective – III                              3   0   0      3\n    4                     Project Stage – II including Seminar                0   0   22     11\n                                                                    Total   9   0   22     20\n\n*MC – Satisfactory/Unsatisfactory\n\n#Skill Course - 1 credit with 2 Practical Hours\n\nProfessional Elective-I\n AD511PE      Graph Theory\n AD512PE      Advanced Computer Architecture\n AD513PE     Web Programming\n AD514PE      Image Processing\n AD515PE      Computer Graphics\n\nProfessional Elective - II\n AD621PE       Software Testing Methodologies\n AD622PE       Information",
+        "similarity": 0.3654
+      },
+      {
+        "id": "P3C1",
+        "page": 3,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\nIV YEAR I SEMESTER\n           Course\n  S. No.                              Course Title                 L   T   P    Credits\n           Code\n   1     AD701PC    Introduction to Predictive Analytics                 2    0   0      2\n   2     AD702PC   Web and Social Media Analytics                   3   0   0      3\n   3                     Professional Elective -III                         3   0   0      3\n   4                     Professional Elective -IV                         3   0    0      3\n   5                Open Elective - II                               3   0   0      3\n   6     AD703PC    Professional Practice, Law & Ethics                2   0   0      2\n   7                     Professional Elective -III Lab                      0   0   2      1\n   8     AD704PC    Project Stage - I                                0   0    6      3\n                                                                    Total  14   0   12     20\n\nIV YEAR II SEMESTER\n           Course\n  S. No.",
+        "similarity": 0.3399
+      },
+      {
+        "id": "P1C1",
+        "page": 1,
+        "text": "R22 B.Tech. AI & DS Syllabus                                      JNTU Hyderabad\n\n\n         JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY HYDERABAD\n                B.Tech. in ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\n             COURSE STRUCTURE & SYLLABUS (R22 Regulations)\n                             Applicable from AY 2022-23 Batch\n\nI YEAR I SEMESTER\n    S.    Course                      Course                   L  T  P   Credits\n   No.    Code\n   1.   MA101BS   Matrices and Calculus                             3   1   0     4\n   2.    PH102BS   Applied Physics                                  3   1   0     4\n   3.    CS103ES   Programming for Problem Solving                    3   0   0     3\n   4.   ME104ES   Engineering Workshop                            0   1   3     2.5\n   5.   EN105HS   English for Skill Enhancement                       2   0   0     2\n   6.    CS106ES   Elements of Computer Science & Engineering          0   0   2     1\n   7.    PH107BS   Applied Physics Laboratory                         0   0   3     1.5",
+        "similarity": 0.3209
+      }
+    ],
+    "status": "refusal",
+    "seconds": 7.966,
+    "host_peak_mib": 2006.66,
+    "host_delta_mib": 1.72
+  }
+}

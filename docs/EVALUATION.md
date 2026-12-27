@@ -20,4 +20,4 @@ In each answer sheet, enter 0 or 1 in the yellow scoring cells. Check raw text e
 
 Record three observed failures with question IDs, evidence, a likely cause, a proposed fix and a retest criterion. If fewer than three failures occurred, say so. Check the Comparison sheet after recalculation in Excel.
 
-Host memory is sampled about every 50 ms. Brief spikes can be missed. Apple Silicon shares memory between CPU and GPU. These figures cannot isolate the app's footprint or prove an 8 GB ceiling. No measured performance is bundled with this release.
+Host memory is sampled about every 50 ms. Brief spikes can be missed. Apple Silicon shares memory between CPU and GPU. These figures cannot isolate the app's footprint or prove an 8 GB ceiling. The separate Linux reference run uses a warm profile. See reports/RESULTS.md.

@@ -8,11 +8,35 @@ CampusMind AI is a local question-answering assistant for the 145-page JNTUH R22
 
 **Maintainer** — Thota Sathwika
 
-**Release** — 1.0.0-rc.1 · Apple Silicon profile · Live laptop benchmarks pending
+**Release** — 1.0.0 · Local curriculum assistant
+
+## Review the project
+
+| Resource | What to look for |
+| --- | --- |
+| [Three-minute demo with narration](demo/CampusMind-AI-Thota-Sathwika.mp4) | Download the MP4 if the preview is unavailable. At 2:05, compare practical hours with credits on page 1. |
+| [Evaluation workbook](reports/AI_Evaluation.xlsx) | All 25 questions, reference answers, both outputs, scores, timing and memory |
+| [Results and three failures](reports/RESULTS.md) | Linux CPU reference measurements and limitations |
+| [University fit workbook](reports/University_Scoring.xlsx) | 25 institutions, 125 feature assessments, public evidence and five pilot proposals |
+| [One-page project note](docs/Tools-Time-Week-One.pdf) | Tools, time estimate and first-week plan |
+| [Engineering plan](docs/WEEK_ONE.md) | Public syllabus pilot, review criteria and next steps |
+
+The Linux benchmark and the demo use Qwen2.5 0.5B and All-MiniLM. A Mac with existing supported models may select a different pair. Use the local evaluation command below to measure that device.
 
 ## Quick start
 
 Open [Ollama](https://ollama.com/download) and use Python 3.11 or 3.12. On an M1 Mac, prefer native arm64 Python. Open Terminal in the extracted repository root.
+
+### Get the code
+
+Download and extract the ZIP or use Git.
+
+```bash
+git clone https://github.com/ThotaSathwika/campusmind-ai.git
+cd campusmind-ai
+```
+
+Allow time for the first download and indexing. A ten-minute launch is a target, not a measured guarantee. If you already have Python and Ollama, follow the fresh installation steps below. The app runs without internet after setup. Keep the local port private when handling restricted material.
 
 ### Existing CampusMind installation
 
@@ -78,7 +102,7 @@ Hybrid search prioritizes exact course matches. A complete matching table row or
 
 The M1 profile limits context to 2,048 tokens, generation to 160 tokens, embeddings to four inputs per batch and chat history to five turns. Ollama is asked to unload models after each generation and final embedding batch. Reloading may add latency.
 
-A clean setup uses about 444 MB of model downloads, plus the Python environment, Ollama and temporary storage. The launcher reserves 2 GiB of free disk space plus an estimate for missing models. This profile has no hard RAM cap. First-run timing and peak memory on an M1 have yet to be measured.
+A clean setup uses about 444 MB of model downloads, plus the Python environment, Ollama and temporary storage. Before downloading missing assets, the launcher reserves 2 GiB of free disk space plus an estimate for missing models. This profile has no hard RAM cap. First-run timing and peak memory on an M1 have yet to be measured.
 
 Setup reuses supported installed models, including Qwen2.5 1.5B, Qwen3 1.7B and Nomic Embed Text where available. Check the sidebar or the benchmark metadata for the actual pair. See [model selection](src/profile.py) for the priority order.
 
@@ -121,4 +145,4 @@ A recognized citation ID only confirms that the passage was retrieved. Read it t
 
 The [MIT license](LICENSE) applies to original project code. The curriculum, models and dependencies retain their own terms. See [third-party notices](THIRD_PARTY_NOTICES.md), [contributing](CONTRIBUTING.md) and [security](SECURITY.md).
 
-Human review and live benchmarking are required before reporting measured performance.
+Review the raw outputs and scoring decisions before using the benchmark to make deployment decisions.
