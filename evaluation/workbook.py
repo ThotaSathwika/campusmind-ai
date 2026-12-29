@@ -133,6 +133,12 @@ def export(runs=None, dest=Path("reports/AI_Evaluation.xlsx")):
                     retrieved,
                 ]
             )
+        # Model responses and questions are data, not spreadsheet formulas.
+        # Preserve their literal text, even when a response starts with '='.
+        for row in ws.iter_rows(min_row=2):
+            for cell in row:
+                if isinstance(cell.value, str):
+                    cell.data_type = "s"
         style(ws, [10, 18, 55, 55, 16, 65, 65, 13, 17, 17, 30, 15, 15, 15, 45, 18])
         for i in range(2, 27):
             ws.row_dimensions[i].height = 80
@@ -209,6 +215,10 @@ def export(runs=None, dest=Path("reports/AI_Evaluation.xlsx")):
         items += list(json.loads((runs / "metadata.json").read_text()).items())
     for item in items:
         m.append(item)
+    for row in m.iter_rows(min_row=2):
+        for cell in row:
+            if isinstance(cell.value, str):
+                cell.data_type = "s"
     style(m, [25, 115])
     for i in range(2, m.max_row + 1):
         m.row_dimensions[i].height = 44
