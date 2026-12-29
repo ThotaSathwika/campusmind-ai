@@ -2,22 +2,45 @@ name: Tests
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
+
 jobs:
   unit:
+    # Reuse one hosted runner per OS for both Python versions.
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
-        python: ['3.11', '3.12']
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 12
+    timeout-minutes: 24
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Check launcher syntax
+        run: bash -n mac.sh
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python }}
+          python-version: '3.11'
           cache: pip
-      - run: python -m pip install -r requirements.txt
-      - run: bash -n mac.sh
-      - run: python -m compileall -q app.py setup_local.py src evaluation tests
-      - run: python -m unittest discover -s tests -v
+      - name: Test Python 3.11
+        run: |
+          python -c 'import sys; assert sys.version_info[:2] == (3, 11)'
+          python -m pip install -r requirements.txt
+          python -m compileall -q app.py setup_local.py src evaluation tests
+          python -m unittest discover -s tests -v
+
+      # Report both versions even if the first test step failed.
+      - name: Set up Python 3.12
+        id: py312
+        if: ${{ !cancelled() }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Test Python 3.12
+        if: ${{ !cancelled() && steps.py312.outcome == 'success' }}
+        run: |
+          python -c 'import sys; assert sys.version_info[:2] == (3, 12)'
+          python -m pip install -r requirements.txt
+          python -m compileall -q app.py setup_local.py src evaluation tests
+          python -m unittest discover -s tests -v
