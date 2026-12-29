@@ -14,6 +14,12 @@ def main():
     parser.add_argument("--check", action="store_true", help="Report only, no download")
     parser.add_argument("--pdf", type=Path)
     args = parser.parse_args()
+    if args.pdf is not None:
+        if not args.pdf.is_file():
+            parser.error("--pdf must point to an existing curriculum PDF.")
+        if digest(args.pdf) != SHA:
+            parser.error("--pdf does not match the official curriculum edition.")
+    PDF.parent.mkdir(parents=True, exist_ok=True)
     model_dir = Path(os.environ.get("OLLAMA_MODELS", "~/.ollama/models")).expanduser()
     while not model_dir.exists():
         model_dir = model_dir.parent

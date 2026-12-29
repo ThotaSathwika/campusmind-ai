@@ -114,7 +114,7 @@ Run these commands in the activated environment.
 python -m unittest discover -s tests -v
 ```
 
-Unit tests use synthetic PDFs and mocked model calls. For a live comparison, stop Streamlit and run the following command.
+Unit tests use synthetic PDFs and mocked model calls. GitHub Actions tests both Python 3.11 and 3.12 on Linux and macOS, using one hosted runner per operating system. The Streamlit smoke test exercises source citations, saved answers and exact PDF search. These checks do not measure live M1 inference. For a live comparison, stop Streamlit and run the following command.
 
 ```bash
 bash mac.sh evaluate
