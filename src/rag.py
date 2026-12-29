@@ -3,7 +3,7 @@
 from pathlib import Path
 from src.evidence import resolve as validate_answer, evidence_order, terms
 from collections import Counter
-import hashlib, json, math, re, time, urllib.request, threading
+import hashlib, json, math, re, time, urllib.request, threading, tempfile
 import numpy as np
 import pymupdf
 import psutil
@@ -170,18 +170,54 @@ class Assistant:
         cache = ROOT / ".cache"
         cache.mkdir(exist_ok=True)
         filename = cache / (key + ".npy")
+        self.vectors = None
         if filename.exists():
-            self.vectors = np.load(filename, allow_pickle=False)
-            if len(self.vectors) != len(self.chunks):
-                raise ValueError("Delete invalid .cache folder and restart.")
-        else:
-            self.vectors = embed([c["text"] for c in self.chunks], model=self.embedding)
-            np.save(filename, self.vectors, allow_pickle=False)
+            try:
+                cached = np.load(filename, allow_pickle=False)
+                if self._valid_vectors(cached):
+                    self.vectors = cached
+            except (OSError, ValueError, EOFError):
+                # An interrupted write or incompatible cache is recoverable.
+                pass
+        if self.vectors is None:
+            vectors = embed([c["text"] for c in self.chunks], model=self.embedding)
+            if not self._valid_vectors(vectors):
+                raise RuntimeError("Ollama returned an invalid embedding index.")
+            # Write beside the destination and replace atomically. Readers never
+            # see a partially written index, even with concurrent app sessions.
+            temporary = None
+            try:
+                with tempfile.NamedTemporaryFile(
+                    dir=cache, suffix=".part", delete=False
+                ) as handle:
+                    temporary = Path(handle.name)
+                    np.save(handle, vectors, allow_pickle=False)
+                temporary.replace(filename)
+            finally:
+                if temporary is not None:
+                    temporary.unlink(missing_ok=True)
+            self.vectors = vectors
+
+    def _valid_vectors(self, vectors):
+        return (
+            isinstance(vectors, np.ndarray)
+            and vectors.ndim == 2
+            and vectors.shape[0] == len(self.chunks)
+            and vectors.shape[1] > 0
+            and np.issubdtype(vectors.dtype, np.floating)
+            and np.isfinite(vectors).all()
+            and (np.linalg.norm(vectors, axis=1) > 0).all()
+        )
 
     def retrieve(self, question, mode):
         if mode not in ("dense", "hybrid"):
             raise ValueError("Unknown retrieval mode")
         q = embed([question], True, self.embedding)[0]
+        if q.shape != (self.vectors.shape[1],) or not np.isfinite(q).all():
+            raise RuntimeError(
+                "Ollama returned a query embedding incompatible with the index. "
+                "Restart CampusMind after checking the installed model."
+            )
         dense = self.vectors @ q
         ids = ranked_indices(
             dense, bm25(question, self.chunks) if mode == "hybrid" else None
