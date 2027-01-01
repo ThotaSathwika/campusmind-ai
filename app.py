@@ -4,6 +4,8 @@ import base64
 import hashlib
 import html
 import re
+import os
+import workspace as ws
 
 
 import pymupdf
@@ -180,39 +182,50 @@ with st.sidebar:
         "＋  New question", type="primary", use_container_width=True, on_click=clear
     )
 
+    label("Workspace")
+    hosted = os.getenv("CAMPUSMIND_MODE", "").lower() == "search"
+    view = st.radio("Workspace", ws.VIEWS, key="view", index=1 if hosted else 0,
+                    label_visibility="collapsed")
+    st.divider()
+    st.caption("Use public curriculum questions only. A shared app processes queries on its server.")
+
+if ws.render(view):
+    st.stop()
+
+if not PDF.exists():
+    try:
+        ws.fetch_pdf(PDF, SHA)
+    except (OSError, ValueError):
+        st.warning("Automatic download failed. Use the official PDF below.")
 version = PDF.stat().st_mtime_ns if PDF.is_file() else None
 pages = inspect_pdf(version) if version else 0
 if not pages:
     setup()
 
+if view == "Curriculum explorer":
+    st.title("Curriculum explorer")
+    page_no = st.number_input("Go to PDF page", 1, pages, 1)
+    with pymupdf.open(PDF) as document:
+        page = document[page_no - 1]
+        st.image(page.get_pixmap(matrix=pymupdf.Matrix(1.45, 1.45)).tobytes("png"),
+                 use_container_width=True)
+    st.stop()
+
 with st.sidebar:
-    label("Workspace")
-    view = st.radio(
-        "Workspace",
-        ["Ask AI", "Find in PDF", "Saved answers"],
-        key="view",
-        label_visibility="collapsed",
-    )
-    st.divider()
     label("Your curriculum")
     markup(
         f'<div class="doc"><b>AI &amp; Data Science</b><br><small>JNTUH · R22 · {pages} pages</small></div>'
     )
     if st.button("Browse curriculum", use_container_width=True):
         reader(1)
-    with st.expander("Search settings"):
-        mode = st.radio(
-            "Retrieval",
-            ["hybrid", "dense"],
-            format_func=lambda s: (
-                "Keywords + meaning" if s == "hybrid" else "Meaning only"
-            ),
-        )
-        st.caption("Each question is searched independently.")
-        if state.get("models"):
-            st.text(state.models)
-        st.markdown(f"[Official curriculum ↗]({SOURCE})")
-    st.caption("Questions stay on this device. Saved answers last for this session.")
+    mode = "PDF search" if hosted else st.radio(
+        "Retrieval", ["hybrid", "dense", "PDF search"],
+        format_func=lambda v: {"hybrid": "Keywords + meaning", "dense": "Meaning only",
+                               "PDF search": "PDF search · no model"}[v])
+    if mode != "PDF search" and state.get("models"):
+        st.text(state.models)
+    st.markdown(f"[Official curriculum ↗]({SOURCE})")
+    st.caption("Saved answers last for this session.")
 
 
 def present(q, r, key):
@@ -225,6 +238,10 @@ def present(q, r, key):
         "refusal": "No clear match",
     }.get(r["status"], "Result")
     label(f"{kind}  ·  {r['seconds']:.1f} s")
+    if r.get("fallback"):
+        st.info("Ollama was unavailable. Showing PDF search results instead.")
+    if r.get("mode") == "PDF search":
+        st.caption("PDF search · exact entries and excerpts only")
     body = re.sub(r"\[P(\d+)C\d+\]", r"[page \1]", r["answer"])
     if r["status"] == "refusal":
         body = "I couldn’t confirm this in the retrieved passages. Try a course code or search the PDF directly."
@@ -331,6 +348,8 @@ if not state.turns:
     )
 else:
     label("CampusMind AI   /   JNTUH R22")
+if mode == "PDF search":
+    st.info("PDF search mode · Exact curriculum entries and excerpts, without a language model.")
 with st.form("question"):
     left, right = st.columns([5, 1])
     q = left.text_input(
@@ -366,11 +385,19 @@ if submit:
         st.warning("Enter a question or choose a suggestion.")
     else:
         try:
-            bot = load(version)
-            state.models = f"{bot.model}\n{bot.embedding}"
+            requested = mode
             with st.spinner("Reading curriculum passages…"):
-                result = bot.answer(q.strip(), mode)
-            result["mode"] = mode
+                if mode != "PDF search":
+                    try:
+                        bot = load(version)
+                        state.models = f"{bot.model}\n{bot.embedding}"
+                        result = bot.answer(q.strip(), mode)
+                        result["mode"] = mode
+                    except (RuntimeError, OSError, ValueError):
+                        mode = "PDF search"
+                if mode == "PDF search":
+                    result = ws.search(q.strip(), ws.passages(PDF, version))
+                    result["fallback"] = not hosted and "PDF search" != requested
             state.turns = ([(q.strip(), result)] + state.turns)[:5]
         except Exception as exc:
             st.warning(

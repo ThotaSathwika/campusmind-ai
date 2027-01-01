@@ -23,6 +23,20 @@ CampusMind AI is a local question-answering assistant for the 145-page JNTUH R22
 
 The Linux benchmark and the demo use Qwen2.5 0.5B and All-MiniLM. A Mac with existing supported models may select a different pair. Use the local evaluation command below to measure that device.
 
+## Explore the workspace
+
+Run `app.py` once and switch between 12 views in the sidebar. The dashboard, benchmark, university comparison, test links, demo, downloads and project notes work without a PDF or Ollama. The curriculum explorer, exact search and saved notes use the same session as Ask AI. Download your notes before leaving.
+
+**Local AI** uses the setup below. If Ollama is unavailable, the app labels the fallback and searches the PDF for matching entries or excerpts. To try the hosted experience locally, run `CAMPUSMIND_MODE=search python -m streamlit run app.py`.
+
+**Streamlit Community Cloud** — Choose this repository, branch `main`, entry point `app.py` and Python 3.12. In Advanced settings → Secrets, add the following top-level setting before deploying.
+
+```toml
+CAMPUSMIND_MODE = "search"
+```
+
+This starts on Dashboard and skips Ollama. On first curriculum access, the app fetches the official JNTUH PDF and checks its SHA-256. If the download fails, follow the upload prompt for the same public edition. Hosted questions are processed on the server. Use only public information. Search mode provides cited lookups and excerpts, without generative AI. The video and performance figures describe the local reference setup.
+
 ## Quick start
 
 Open [Ollama](https://ollama.com/download) and use Python 3.11 or 3.12. On an M1 Mac, prefer native arm64 Python. Open Terminal in the extracted repository root.
@@ -104,7 +118,7 @@ The M1 profile limits context to 2,048 tokens, generation to 160 tokens, embeddi
 
 A clean setup uses about 444 MB of model downloads, plus the Python environment, Ollama and temporary storage. Before downloading missing assets, the launcher reserves 2 GiB of free disk space plus an estimate for missing models. This profile has no hard RAM cap. First-run timing and peak memory on an M1 have yet to be measured.
 
-Setup reuses supported installed models, including Qwen2.5 1.5B, Qwen3 1.7B and Nomic Embed Text where available. Check the sidebar or the benchmark metadata for the actual pair. See [model selection](src/profile.py) for the priority order.
+Setup reuses supported installed models, including Qwen2.5 1.5B, Qwen3 1.7B and Nomic Embed Text where available. Check the sidebar after an AI request or the benchmark metadata for the actual pair. See [model selection](src/profile.py) for the priority order.
 
 ## Tests and evaluation
 
@@ -126,7 +140,7 @@ The runner sends 25 questions through each retrieval method. It saves raw respon
 
 | Path | Contents |
 | --- | --- |
-| [app.py](app.py) | Streamlit interface |
+| [app.py](app.py) · [workspace.py](workspace.py) | Streamlit navigation, curriculum search and interactive reports |
 | [setup_local.py](setup_local.py) · [mac.sh](mac.sh) | Installation checks and local launcher |
 | [src/](src/) | Model settings, search and citation validation |
 | [evaluation/](evaluation/) | Benchmark, question set and workbook exporter |
