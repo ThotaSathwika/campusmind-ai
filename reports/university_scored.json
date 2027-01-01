@@ -1,0 +1,634 @@
+[
+  {
+    "name": "BML Munjal University",
+    "urls": [
+      "https://www.bmu.edu.in/news/powering-the-future-bmu-launches-ai-advanced-data-computing-centre/",
+      "https://www.bmu.edu.in/wp-content/uploads/2025/05/Student-Handbook-2024-25-Revised_3.pdf#page=71",
+      "https://www.bmu.edu.in/industry-collaborations/",
+      "https://www.bmu.edu.in/courses/b-tech/b-tech-computer-science-engineering/specialisations/"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/8883133_Data-of-Sexual-harassment-in-Universities.pdf#page=3",
+    "state": "Haryana",
+    "ratings": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "CSE Data Science and AI specialization [4]",
+      "NVIDIA high-performance computing infrastructure [1]",
+      "AI and Advanced Data Computing Centre [1]",
+      "NVIDIA partnership [1]",
+      "Hands-on experimentation and incubation [1]"
+    ],
+    "score": 100.0
+  },
+  {
+    "name": "Bennett University",
+    "urls": [
+      "https://www.bennett.edu.in/programs/b-tech-artificial-intelligence/",
+      "https://www.bennett.edu.in/nvidia-bennett-research-centre/",
+      "https://www.bennett.edu.in/programs/bsc-artificial-intelligence/",
+      "https://www.bennett.edu.in/programs/btech-cse/specialisation-artificial-intelligence/"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/5433726_bennett-university-report-inspection-purpose.pdf#page=1",
+    "state": "Uttar Pradesh",
+    "ratings": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "Existing BTech/BCA AI specialization [4]",
+      "NVIDIA DGX-1 V100 system [2]",
+      "NVIDIA Bennett AI research centre [2]",
+      "NVIDIA AI partnership [2]",
+      "AI projects and industry learning [1,4]"
+    ],
+    "score": 100.0
+  },
+  {
+    "name": "Chandigarh University",
+    "urls": [
+      "https://www.cuchd.in/research/sdg/artificial-intelligence.php",
+      "https://www.cuchd.in/uie/computer-science-and-engg/research.php",
+      "https://www.cuchd.in/admissions/specialized-programs.php"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/Private%20University/Consolidated_List_Private_Universities.pdf#page=14",
+    "state": "Punjab",
+    "ratings": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "AI/ML CSE specialization [3]",
+      "GPU-equipped AI lab [1]",
+      "AI/ML and data research groups [2]",
+      "IBM analytics teaching partnership [3]",
+      "Lab courses and course projects [1,3]"
+    ],
+    "score": 100.0
+  },
+  {
+    "name": "Mahindra University",
+    "urls": [
+      "https://www.mahindrauniversity.edu.in/centre-for-ai-and-supercomputing/?faculty-department=all&faculty-nomenclature=all&faculty-page=3&faculty-researchgroup=all&faculty-school=centre-for-ai-and-supercomputing",
+      "https://www.mahindrauniversity.edu.in/programs/m-tech/m-tech-in-artificial-intelligence-and-data-science/",
+      "https://www.mahindrauniversity.edu.in/programs/b-tech/artificial-intelligence-program/"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/5375938_Anurag-University%2C-Telangana.pdf#page=182",
+    "state": "Telangana",
+    "ratings": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "BTech AI and MTech AI & DS [2,3]",
+      "NVIDIA supercomputing infrastructure [1]",
+      "AI and Supercomputing Centre [1]",
+      "Named UC San Diego collaboration at AI centre [1]",
+      "Final-year research and live projects [3]"
+    ],
+    "score": 100.0
+  },
+  {
+    "name": "Mohan Babu University",
+    "elig": "https://www.ugc.gov.in/oldpdf/Consolidated_List_Private_Universities.pdf#page=1",
+    "urls": [
+      "https://www.mbu.asia/centre-for-intelligent-computing/",
+      "https://www.mbu.asia/wp-content/uploads/2025/03/B.Tech-AIDS-Information-Brochure.pdf#page=2",
+      "https://www.mbu.asia/wp-content/uploads/2025/03/MBU-Information-Brochure.pdf#page=10"
+    ],
+    "state": "Andhra Pradesh",
+    "ratings": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "BTech CSE AI & DS [2]",
+      "GPU-enabled lab systems [2]",
+      "Intelligent Computing research centre [1]",
+      "IBM academic collaboration for AI/ML and DS [3]",
+      "Student research projects and training [1,2,3]"
+    ],
+    "score": 100.0
+  },
+  {
+    "name": "Chitkara University",
+    "urls": [
+      "https://www.chitkara.edu.in/cade",
+      "https://www.chitkara.edu.in/news/chitkara-university-establish-centre-for-future-technologies-and-innovation/",
+      "https://www.chitkara.edu.in/news/chitkara-university-inks-mou-with-nec-corporation-india-for-comprehensive-academic-program/",
+      "https://chitkara.edu.in/pdf/2026/fee-structure/Chitkara-Engg-Fee-Structure-2026.pdf#page=2"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/3100342_list-of-397-NEP-SAARTHIs-from-68-HEIs.pdf#page=9",
+    "state": "Punjab",
+    "ratings": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "BE AI/ML with Microsoft listed for 2026 [4]",
+      "NEC MoU describes intended lab; CADE has tech infrastructure, no confirmed HPC hardware [1,3]",
+      "CADE integrates applied analytics research [1]",
+      "NEC and Microsoft collaborations [3,4]",
+      "Practical training and projects [2,3]"
+    ],
+    "score": 87.5
+  },
+  {
+    "name": "MIT World Peace University",
+    "urls": [
+      "https://mitwpu.edu.in/industry-40-technology-laboratory",
+      "https://mitwpu.edu.in/news/kohler-inaugurates-its-first-ai-lab-in-india-at-mit-wpu-pune",
+      "https://mitwpu.edu.in/programme/btech-computer-science-and-engineering-artificial-intelligence-and-data-science/1000"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/7034768_LSPQ-No-100-Annexure-I.pdf#page=21",
+    "state": "Maharashtra",
+    "ratings": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "BTech CSE AI & DS [3]",
+      "Industry 4.0 and Kohler AI labs; equipment specifics not verified [1,2]",
+      "Kohler lab for applied AI research [2]",
+      "Capgemini and Kohler collaborations [1,2]",
+      "Projects and experiential learning [1,2]"
+    ],
+    "score": 87.5
+  },
+  {
+    "name": "REVA University",
+    "urls": [
+      "https://www.reva.edu.in/research-computer-science-and-engineering",
+      "https://www.reva.edu.in/centres-of-excellence",
+      "https://www.reva.edu.in/uiic",
+      "https://www.reva.edu.in/course/btech-cse-artificial-intelligence-data-science"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/3100342_list-of-397-NEP-SAARTHIs-from-68-HEIs.pdf#page=6",
+    "state": "Karnataka",
+    "ratings": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "BTech CSE AI & DS [4]",
+      "Computational intelligence lab with high-end desktops, not explicit GPUs/HPC [1]",
+      "Computational intelligence research centre [1]",
+      "UiPath RPA lab collaboration [1]",
+      "IDEA Lab hands-on prototype opportunities [3]"
+    ],
+    "score": 87.5
+  },
+  {
+    "name": "RV University",
+    "urls": [
+      "https://rvu.edu.in/research/dhee-centre-for-ai-and-data-science/",
+      "https://rvu.edu.in/research/center-for-applied-and-responsible-ai/",
+      "https://dev.rvu.edu.in/wp-content/uploads/2026/01/UGC-Public-Self-Disclosure.pdf#page=232",
+      "https://socse.rvu.edu.in/programmes/undergraduate-programmes/btech-hon-computer-science-and-engineering-program/b-tech-hons-semester-courses/"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/consolidated%20list%20of%20All%20universities.pdf#page=19",
+    "state": "Karnataka",
+    "ratings": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "BTech concentrations include ML, DS and GenAI [4]",
+      "Dhee and CARA centres; hardware not stated [1,2]",
+      "Dedicated AI and DS research centres [1,2]",
+      "QpiAI industry MoU [3]",
+      "Research internships and projects [2,4]"
+    ],
+    "score": 87.5
+  },
+  {
+    "name": "SRM University AP",
+    "urls": [
+      "https://www.srmap.edu.in/wp-content/uploads/2026/09/Admission-Booklet-AY-2026-2027-Domestic.pdf#page=54",
+      "https://www.srmap.edu.in/seas/computer-science-and-engineering/programme-highlights/",
+      "https://www.srmap.edu.in/wp-content/uploads/2026/02/Docket-Srmap.pdf#page=19"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/Consolidated_List_Private_Universities.pdf#page=1",
+    "state": "Andhra Pradesh",
+    "ratings": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "2026–27 BTech AI and doctoral programmes [1]",
+      "Advanced computational infrastructure and AI lab, no GPU model documented [1,2]",
+      "Dedicated AI Technology Institute [1]",
+      "CMU School of Computer Science collaboration [3]",
+      "Industry capstone and internships [2]"
+    ],
+    "score": 87.5
+  },
+  {
+    "name": "VIT-AP University",
+    "urls": [
+      "https://vitap.ac.in/industrial-collaboration",
+      "https://vitap.ac.in/academic-research",
+      "https://www.vitap.ac.in/allschools/SCOPE/undergraduate/cse-aiml"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/Consolidated%20list%20of%20All%20Universities.pdf#page=3",
+    "state": "Andhra Pradesh",
+    "ratings": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "evidence": [
+      "BTech CSE AI/ML [3]",
+      "Hands-on labs and resource sharing; specific hardware not documented [1]",
+      "AI/ML and data analytics research areas [2]",
+      "Boston Training Academy AI/DS collaboration [1]",
+      "Hands-on training and projects [1,3]"
+    ],
+    "score": 87.5
+  },
+  {
+    "name": "Manipal University Jaipur",
+    "urls": [
+      "https://jaipur.manipal.edu/fosta/department-of-artifitial-intelligence-machine-learning.php",
+      "https://www.jaipur.manipal.edu/fosta/b-tech-artifitial-intelligence.php"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/7034768_LSPQ-No-100-Annexure-I.pdf#page=28",
+    "state": "Rajasthan",
+    "ratings": [
+      2,
+      2,
+      2,
+      0,
+      2
+    ],
+    "evidence": [
+      "BTech AI/ML specialization and MTech [1,2]",
+      "HPC lab and computing servers [1]",
+      "AI/DS lab supports research [1]",
+      "No named AI/data partner documented in reviewed pages",
+      "Hands-on AI projects [1,2]"
+    ],
+    "score": 85.0
+  },
+  {
+    "name": "Parul University",
+    "urls": [
+      "https://www.paruluniversity.ac.in/wp-content/uploads/2026/03/Institutional-Development-Plan.pdf#page=30",
+      "https://www.paruluniversity.ac.in/wp-content/uploads/2025/09/Artificial-Intelligence-and-Data-Science_f_Information-Booklet.pdf#page=2",
+      "https://www.paruluniversity.ac.in/life-at-pu/campus-life/"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/Consolidated%20List%20of%20All%20Universities.pdf#page=11",
+    "state": "Gujarat",
+    "ratings": [
+      2,
+      2,
+      1,
+      1,
+      2
+    ],
+    "evidence": [
+      "BTech CSE AI-DS [2]",
+      "AI & Supercomputing Hub [3]",
+      "AI research clusters planned; existing hub supports experimentation [1,3]",
+      "Industry-oriented curriculum, no specific AI partner evidenced [2]",
+      "Project-based learning and internships [2]"
+    ],
+    "score": 82.5
+  },
+  {
+    "name": "Nirma University",
+    "urls": [
+      "https://ceds.nirmauni.ac.in/about/areas-of-research/",
+      "https://ceds.nirmauni.ac.in/about/overview/",
+      "https://ceds.nirmauni.ac.in/about/objectives/",
+      "https://cse.nirmauni.ac.in/academics/programmes/programmes-offered/"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/Consolidated%20List%20of%20All%20Universities.pdf#page=11",
+    "state": "Gujarat",
+    "ratings": [
+      2,
+      1,
+      2,
+      2,
+      1
+    ],
+    "evidence": [
+      "BTech AI/ML and MTech DS [4]",
+      "Data science CoE; advanced compute access mentioned without specific hardware [2,3]",
+      "Nirma-Binghamton DS research centre [1,2]",
+      "Named academic partner SUNY Binghamton [2]",
+      "Training and consultancy activities [3]"
+    ],
+    "score": 82.5
+  },
+  {
+    "name": "Dhirubhai Ambani University",
+    "urls": [
+      "https://daiict.ac.in/ai-ml-and-data-science",
+      "https://www.daiict.ac.in/sites/default/files/other-files/BS-MS_DS_AI_2026.pdf#page=4",
+      "https://daiict.ac.in/bs-ms-data-science-artificial-intelligence"
+    ],
+    "elig": "https://www.ugc.gov.in/universitydetails/Private_university_other?id=178",
+    "state": "Gujarat",
+    "ratings": [
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "evidence": [
+      "New BS-MS AI & DS [2,3]",
+      "HPC/GPU simulations described, hardware ownership not explicit [1]",
+      "AI/ML/DS research group [1]",
+      "Industry internships mentioned but no named AI partner [2]",
+      "Applied projects, internships and capstone [2]"
+    ],
+    "score": 80.0
+  },
+  {
+    "name": "PES University",
+    "urls": [
+      "https://cs.pes.edu/",
+      "https://research.pes.edu/centre/centre-for-data-science-and-applied-machine-learn/",
+      "https://research.pes.edu/centre/centre-for-data-science-and-applied-machine-learn/research-areas/",
+      "https://pes.edu/btech/"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/7034768_LSPQ-No-100-Annexure-I.pdf#page=16",
+    "state": "Karnataka",
+    "ratings": [
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "evidence": [
+      "BTech CSE-AIML [4]",
+      "Data science research centre; hardware not specified [1,2]",
+      "CDSAML AI/ML research and publications [2]",
+      "Huawei joint innovation lab; AI-specific scope not established [1]",
+      "Club projects and applied ML research tooling [1,2]"
+    ],
+    "score": 80.0
+  },
+  {
+    "name": "Lovely Professional University",
+    "urls": [
+      "https://www.lpu.in/programmes/msc-data-science",
+      "https://www.lpu.in/academics/research/industry-collaborations.php",
+      "https://www.lpu.in/Innovations.php"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/privateuni/lovelyuni.pdf#page=1",
+    "state": "Punjab",
+    "ratings": [
+      2,
+      1,
+      1,
+      2,
+      2
+    ],
+    "evidence": [
+      "MSc Data Science with IBM [1]",
+      "AI lab in Innovation Studio; compute specification not stated [3]",
+      "Innovation Studio supports experimentation [3]",
+      "IBM data science collaboration [1]",
+      "Industry and capstone projects [1]"
+    ],
+    "score": 77.5
+  },
+  {
+    "name": "Presidency University Bengaluru",
+    "urls": [
+      "https://presidencyuniversity.in/events/psocse-signs-mou-with-cynux-era-to-strengthen-industryacademia-collaboration",
+      "https://presidencyuniversity.in/life-at-presidency/industry-connect/",
+      "https://presidencyuniversity.in/uploads/images/6b20cf379fd121797312311.pdf#page=1"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/7034768_LSPQ-No-100-Annexure-I.pdf#page=16",
+    "state": "Karnataka",
+    "ratings": [
+      2,
+      1,
+      1,
+      2,
+      2
+    ],
+    "evidence": [
+      "BTech CSE DS curriculum [3]",
+      "Centre of Excellence with Capgemini; AI hardware not documented [2]",
+      "AI research is a focus in MoU; dedicated AI research centre not verified [1]",
+      "CYNUX ERA AI/DS MoU [1]",
+      "Structured internships and practical projects in MoU [1]"
+    ],
+    "score": 77.5
+  },
+  {
+    "name": "Amity University Noida",
+    "urls": [
+      "https://www.amity.edu/noida/acai/research-projects.aspx",
+      "https://amity.edu/course-details.aspx?cfn=MLeHZOVy9HBLma7DXmiaNQ%3D%3D&fd=FzNymoX3dH0%3D",
+      "https://amity.edu/course-details.aspx?cfn=pgFJ6jEFS7CcDXyQgaC5Xw%3D%3D&fd=FzNymoX3dH0%3D"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/Consolidated%20list%20of%20All%20Universities.pdf#page=39",
+    "state": "Uttar Pradesh",
+    "ratings": [
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    "evidence": [
+      "BSc and BTech AI & DS at Noida [2,3]",
+      "Dedicated AI centre; hardware not specified [1]",
+      "AI centre lists interdisciplinary research [1]",
+      "Collaborative research described, named partner not evidenced [1]",
+      "Applied research opportunities; no specific assessed project evidenced [1]"
+    ],
+    "score": 75.0
+  },
+  {
+    "name": "Alliance University",
+    "urls": [
+      "https://www.alliance.edu.in/wp-content/uploads/2026/02/ALLIANCE-B.TECH-BROCHURE.pdf#page=16",
+      "https://www.alliance.edu.in/uploads/course_university_brochure/btech-brochure.pdf#page=16",
+      "https://www.alliance.edu.in/department/artiificial-intelligence-data-science/"
+    ],
+    "elig": "https://www.ugc.gov.in/universitydetails/university?type=0wBmFB1Rb4JGVzq9UP%2FiOg%3D%3D",
+    "state": "Karnataka",
+    "ratings": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "evidence": [
+      "BTech AI & DS [1]",
+      "Equipped lab facilities stated; hardware not specified [1]",
+      "Research-oriented department, dedicated AI research centre not verified [3]",
+      "Industry expert mentorship, named AI partner not clearly confirmed [1,3]",
+      "Capstone and CV hackathon [1]"
+    ],
+    "score": 70.0
+  },
+  {
+    "name": "CMR University",
+    "urls": [
+      "https://cmr.edu.in/programme/m-tech-artificial-intelligence-ai/",
+      "https://cmr.edu.in/programme/bsc-information-technology/",
+      "https://cmr.edu.in/programme/m-sc-information-technology-in-ai-ml/"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/total%20list.pdf#page=12",
+    "state": "Karnataka",
+    "ratings": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "evidence": [
+      "MTech AI and BSc IT AI/ML [1,2]",
+      "Lab sessions advertised; dedicated hardware not specified [2]",
+      "AI thesis and research emphasis; no named centre evidenced [1]",
+      "Industry/academic projects, unnamed partners [1,2]",
+      "Internships and industry projects [2,3]"
+    ],
+    "score": 70.0
+  },
+  {
+    "name": "Ashoka University",
+    "urls": [
+      "https://scdlds.ashoka.edu.in/about/",
+      "https://www.ashoka.edu.in/ashoka-university-announces-landmark-grant-from-sunil-vachani-to-launch-the-vachani-school-of-advanced-computing/",
+      "https://mphasislab.ashoka.edu.in/pages/about.html",
+      "https://www.ashoka.edu.in/programme/undergraduate-programme-in-computer-science/"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/2660598_Ashoka-University-Part-I.pdf#page=2",
+    "state": "Haryana",
+    "ratings": [
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    "evidence": [
+      "CS curriculum and centre offers DS education; dedicated AI degree not established [1,4]",
+      "Mphasis AI and Applied Tech Lab [3]",
+      "Interdisciplinary AI and DS research centres [1,3]",
+      "Mphasis F1 Foundation collaboration [3]",
+      "Applied interdisciplinary research and student development [1,3]"
+    ],
+    "score": 67.5
+  },
+  {
+    "name": "Anurag University",
+    "urls": [
+      "https://auic.anurag.edu.in/programs/b-tech-in-artificial-intelligence/",
+      "https://auic.anurag.edu.in/programs/research-ai-2/",
+      "https://www.anurag.edu.in/program/b-tech-in-artificial-intelligence-ai-and-ml"
+    ],
+    "elig": "https://www.ugc.gov.in/pdfnews/5375938_Anurag-University%2C-Telangana.pdf#page=4",
+    "state": "Telangana",
+    "ratings": [
+      2,
+      0,
+      2,
+      1,
+      2
+    ],
+    "evidence": [
+      "BTech AI/ML [1,3]",
+      "Infrastructure tab present but specific facility/hardware not evidenced",
+      "AI team and dated publication figures [2]",
+      "Industry partners mentioned without name [1,3]",
+      "Hands-on projects, real cases [3]"
+    ],
+    "score": 67.5
+  },
+  {
+    "name": "Pandit Deendayal Energy University",
+    "urls": [
+      "https://www.pdpu.ac.in/downloads/Annual%20Report-2022-23.pdf#page=3",
+      "https://pdpu.ac.in/downloads/NAAC%20-%20SSR%20%28Cycle%20II%29.pdf#page=46",
+      "https://www.pdpu.ac.in/engineering.html"
+    ],
+    "elig": "https://www.ugc.gov.in/oldpdf/Consolidated%20List%20of%20All%20Universities.pdf#page=11",
+    "state": "Gujarat",
+    "ratings": [
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    "evidence": [
+      "AI and DS appear among engineering offerings; exact named degree not verified [3]",
+      "Translational Research Centre covers AI/data [1]",
+      "TREC and research information portal [1,2]",
+      "General industry/knowledge partners, none named for AI [1]",
+      "Research/innovation activities [1,2]"
+    ],
+    "score": 60.0
+  },
+  {
+    "name": "Ahmedabad University",
+    "urls": [
+      "https://ahduni.edu.in/majors/data-science-and-artificial-intelligence/",
+      "https://ahduni.edu.in/news/strengthening-industry-academia-collaboration-to-train-engineers-of-future/",
+      "https://ahduni.edu.in/academics/programmes/undergraduate-programmes/"
+    ],
+    "elig": "https://www.ugc.gov.in/universitydetails/university?type=0wBmFB1Rb4JGVzq9UP%2FiOg%3D%3D",
+    "state": "Gujarat",
+    "ratings": [
+      1,
+      0,
+      1,
+      2,
+      1
+    ],
+    "evidence": [
+      "AI/DS BS announced for 2027, not scored as current degree [1]",
+      "No dedicated AI hardware/lab verified",
+      "AI joint research initiatives [2]",
+      "Silver Touch and eInfochips AI/DS collaborations [2]",
+      "Future programme projects and internships planned [1]; current partner engagement reported [2]"
+    ],
+    "score": 45.0
+  }
+]
