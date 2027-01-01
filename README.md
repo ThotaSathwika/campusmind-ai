@@ -15,9 +15,9 @@ CampusMind AI is a local question-answering assistant for the 145-page JNTUH R22
 | Resource | What to look for |
 | --- | --- |
 | [Three-minute demo with narration](demo/CampusMind-AI-Thota-Sathwika.mp4) | Download the MP4 if the preview is unavailable. At 2:05, compare practical hours with credits on page 1. |
-| [Evaluation workbook](reports/AI_Evaluation.xlsx) | All 25 questions, reference answers, both outputs, scores, timing and memory |
+| [Download AI Evaluation (.xlsx)](https://raw.githubusercontent.com/ThotaSathwika/campusmind-ai/main/reports/AI_Evaluation.xlsx) | All 25 questions, reference answers, both outputs, scores, timing and memory |
 | [Results and three failures](reports/RESULTS.md) | Linux CPU reference measurements and limitations |
-| [University fit workbook](reports/University_Scoring.xlsx) | 25 institutions, 125 feature assessments, public evidence and five pilot proposals |
+| [Download Top 25 Universities (.xlsx)](https://raw.githubusercontent.com/ThotaSathwika/campusmind-ai/main/reports/University_Scoring.xlsx) | 25 institutions, 125 feature assessments, public evidence and five pilot proposals |
 | [One-page project note](docs/Tools-Time-Week-One.pdf) | Tools, time estimate and first-week plan |
 | [Engineering plan](docs/WEEK_ONE.md) | Public syllabus pilot, review criteria and next steps |
 
@@ -139,7 +139,7 @@ The runner sends 25 questions through each retrieval method. It saves raw respon
 
 A recognized citation ID only confirms that the passage was retrieved. Read it to verify the claim. PDF table extraction can lose column relationships. Small models can omit facts or refuse valid questions. Use the public curriculum for this demonstration. Keep private records and local logs out of Git.
 
-[University research](reports/University_Scoring.xlsx) covers 25 selected private Indian universities. The scores reflect published evidence, and tied scores represent equal rubric outcomes. They do not establish procurement intent.
+[University research](https://raw.githubusercontent.com/ThotaSathwika/campusmind-ai/main/reports/University_Scoring.xlsx) covers 25 selected private Indian universities. The scores reflect published evidence, and tied scores represent equal rubric outcomes. They do not establish procurement intent.
 
 ## License and attribution
 
